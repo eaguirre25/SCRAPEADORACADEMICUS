@@ -1,6 +1,6 @@
-# Dossier diario de convocatorias | 2026-11-28
+# Dossier diario de convocatorias | 2026-11-29
 
-- Nuevas: **0** | Total relevantes: **42**
+- Nuevas: **0** | Total relevantes: **45**
 
 ## Novedades del día
 
@@ -15,7 +15,7 @@ No aparecieron convocatorias nuevas respecto del historial guardado.
 - Temas: **educación, política, humanidades, ciencias sociales**
 - Puntaje estratégico: **74**
 - Estado: **abierta**
-- Cierre: **su (2026-11-29)**
+- Cierre: **su (2026-12-06)**
 - Enlace: https://seer.ufrgs.br/index.php/Poled/about/submissions
 
 Envíos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes.…
@@ -27,7 +27,7 @@ Envíos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú 
 - Temas: **educación, política**
 - Puntaje estratégico: **64**
 - Estado: **abierta**
-- Cierre: **de do (2026-11-29)**
+- Cierre: **de do (2026-12-06)**
 - Enlace: https://periodicos.ufmg.br/index.php/edrevista/about/submissions
 
 Submissão | Educação em Revista Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Sobre Histórico Comissão Editorial Política Editorial Atual Edições anteriores Submissões Templates Edições para impressão Notícias Contato Pareceristas Ad Hoc Buscar Cadastro Acesso Início / Submissão Submissão O cadastro no sistema e posterior acesso, por meio de login e senha, são…
@@ -39,7 +39,7 @@ Submissão | Educação em Revista Ir para o conteúdo principal Ir para o menu 
 - Temas: **sociología, política, humanidades**
 - Puntaje estratégico: **66**
 - Estado: **abierta**
-- Cierre: **do (2026-11-29)**
+- Cierre: **do (2026-12-06)**
 - Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions
 
 Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
@@ -51,7 +51,7 @@ Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colo
 - Temas: **sociología, política, humanidades**
 - Puntaje estratégico: **66**
 - Estado: **abierta**
-- Cierre: **do (2026-11-29)**
+- Cierre: **do (2026-12-06)**
 - Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#privacyStatement
 
 Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
@@ -63,7 +63,7 @@ Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colo
 - Temas: **sociología, política, humanidades**
 - Puntaje estratégico: **66**
 - Estado: **abierta**
-- Cierre: **do (2026-11-29)**
+- Cierre: **do (2026-12-06)**
 - Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#onlineSubmissions
 
 Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
@@ -75,10 +75,23 @@ Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colo
 - Temas: **sociología, política, humanidades**
 - Puntaje estratégico: **66**
 - Estado: **abierta**
-- Cierre: **do (2026-11-29)**
+- Cierre: **do (2026-12-06)**
 - Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#authorGuidelines
 
 Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
+### Avisos
+
+- Fuente: **Historia de la Educación. Anuario**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **82**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **12/10 (2026-12-10)**
+- Enlace: https://www.saiehe.org.ar/anuario/revista/announcement
+
+Avisos | Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Actual Archivos Avisos Envíos Política editorial Acceso abierto, derechos de autor y gratuidad Revisión por pares…
 
 ### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
 
@@ -321,6 +334,19 @@ Envíos | De Prácticas y Discursos Ir al contenido principal Ir al menú de nav
 
 Envíos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los…
 
+### Envíos
+
+- Fuente: **Clío y Asociados**
+- País / ciudad: **Argentina / Santa Fe**
+- Temas: **educación, política, humanidades**
+- Puntaje estratégico: **58**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **a una (2027-01-01)**
+- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ClioyAsociados/es/about/submissions
+
+Envíos | Clío & Asociados. La historia enseñada Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Clío & Asociados. La historia enseñada Último número Números anteriores Acerca de La Revista Equipo editorial Evaluación Evaluadores Guía de buenas prácticas editoriales Bases de datos e índices Instituciones editoras Para autores Normas editoriales Envíos Llamados y…
+
 ### Propuestas de Dossier Temático
 
 - Fuente: **Revista SAAP**
@@ -373,18 +399,6 @@ Convocatoria al Dossier Perspectivas y Desafíos en la Investigación Cualitativ
 
 Convocatoria Dossier temático. La escuela secundaria: problemas, experiencias y perspectivas. | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / Convocatoria Dossier temático. La…
 
-### La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar ideas en empresas
-
-- Fuente: **Traslaciones / convocatoria UNCuyo**
-- País / ciudad: **Argentina / Mendoza**
-- Temas: **educación, política, humanidades**
-- Puntaje estratégico: **49**
-- Estado: **abierta**
-- Cierre: **25 de octubre (2027-10-25)**
-- Enlace: https://educacion.uncuyo.edu.ar/la-incubadora-de-empresas-uncuyo-abre-una-nueva-convocatoria-para-transformar-ideas-en-empresas
-
-La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar ideas en empresas - Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | Escuelas | Institutos Secretarías Ingresantes Buscar Buscar Buscar Facultad de Educación Buscar Buscar Institucional Institucional La Facultad Organización Institucional Secretarías y Dependencias Departamento de Comunicación Consejo…
-
 ### ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años
 
 - Fuente: **Políticas Educativas – PolEd**
@@ -396,30 +410,6 @@ La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar id
 - Enlace: https://seer.ufrgs.br/index.php/Poled/announcement/view/2254
 
 ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Avisos / ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años 2026-10-01…
-
-### Resultados para "convocatoria"
-
-- Fuente: **Traslaciones / convocatoria UNCuyo**
-- País / ciudad: **Argentina / Mendoza**
-- Temas: **educación, política, humanidades**
-- Puntaje estratégico: **57**
-- Estado: **abierta**
-- Cierre: **jueves 3 de diciembre a las 13 (2113-12-03)**
-- Enlace: https://educacion.uncuyo.edu.ar/buscar_tag/index/?tag=convocatoria
-
-Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | Escuelas | Institutos Secretarías Ingresantes Buscar Buscar Buscar Facultad de Educación Buscar Buscar Institucional Institucional La Facultad Organización Institucional Secretarías y Dependencias Departamento de Comunicación Consejo Directivo Ordenanzas y Resoluciones La Facultad en los medios Plan Estratégico 2030 Carreras Carreras…
-
-### Convocatorias
-
-- Fuente: **Traslaciones / convocatoria UNCuyo**
-- País / ciudad: **Argentina / Mendoza**
-- Temas: **educación, política, humanidades**
-- Puntaje estratégico: **49**
-- Estado: **abierta**
-- Cierre: **jueves 3 de diciembre a las 13 (2113-12-03)**
-- Enlace: https://educacion.uncuyo.edu.ar/categorias/index/convocatorias
-
-Convocatorias - Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | Escuelas | Institutos Secretarías Ingresantes Buscar Buscar Buscar Facultad de Educación Buscar Buscar Institucional Institucional La Facultad Organización Institucional Secretarías y Dependencias Departamento de Comunicación Consejo Directivo Ordenanzas y Resoluciones La Facultad en los medios Plan Estratégico 2030…
 
 ### Recepción continua para la edición N° 18 de la revista “del Prudente saber…”
 
@@ -453,7 +443,7 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2026-12-27)**
+- Cierre: **29% Días (2026-12-28)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
@@ -493,6 +483,18 @@ UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación
 
 Convocatorias | Raigal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Anteriores Acerca de Equipo editorial Sobre la revista Envíos Declaración de privacidad Preservación y archivo Contacto Indexada en... Convocatorias Avisos Buscar Registrarse Entrar Inicio / Convocatorias Convocatorias Llamado para el dossier temático de Raigal N°13 “Inteligencia…
 
+### Anuario de Historia de la Educación
+
+- Fuente: **Historia de la Educación. Anuario**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **78**
+- Estado: **permanente**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Enlace: https://www.saiehe.org.ar/anuario/revista
+
+Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al número actual Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Anuario de Historia de la Educación Actual Archivos Avisos Envíos Política editorial Acceso abierto,…
+
 ### Historia y sociedad
 
 - Fuente: **Historia y Sociedad**
@@ -515,6 +517,29 @@ Avisos | Historia y sociedad Portal de revistas Universidad Nacional de Colombia
 
 Announcements | CONTEXTOS DE EDUCACION Skip to main content Skip to main navigation menu Skip to site footer Open Menu Current Announcements Archives Submissions Privacy Statement Política de acceso abierto Política de cargos para autores y autoras Licencia y Términos de uso Uso de herramientas de inteligencia artificial About About the Journal Editorial Team Contact Previous issues Search Register Login Home /…
 
+### Sobre la revista
+
+- Fuente: **Delito y Sociedad**
+- País / ciudad: **Argentina / Santa Fe**
+- Temas: **sociología, política, ciencias sociales**
+- Puntaje estratégico: **78**
+- Estado: **permanente**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/DelitoySociedad/about/index
+
+Sobre la revista | Delito y Sociedad Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Delito y Sociedad Último número Números anteriores Acerca de Sobre la revista Estructura editorial Contacto Indexaciones Envíos Buscar Registrarse Entrar Inicio / Sobre la revista Sobre la revista Delito y Sociedad. Revista de Ciencias Sociales es una publicación semestral,…
+
+### Para autores
+
+- Fuente: **El Taco en la Brea**
+- País / ciudad: **Argentina / Santa Fe**
+- Temas: **política, humanidades**
+- Puntaje estratégico: **64**
+- Estado: **permanente**
+- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/autores/index
+
+Para autores | El Taco en la Brea Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu El Taco en la Brea Último número Números anteriores Acerca de La Revista Buenas Prácticas Editoriales Cabecera editorial Contacto Estructura editorial Para autores Recepción de trabajos Normas de evaluación Indizaciones Buscar Registrarse Entrar Inicio / Para autores Para autores…
+
 ### Anúncios
 
 - Fuente: **Revista Exitus**
@@ -525,3 +550,15 @@ Announcements | CONTEXTOS DE EDUCACION Skip to main content Skip to main navigat
 - Enlace: https://portaldeperiodicos.ufopa.edu.br/index.php/revistaexitus/announcement
 
 Anúncios | Revista Exitus Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Atual Arquivos Indexadores Avaliadores ad hoc 2026 2025 2024 2023 2022 2021 2020 2019 Template Anúncios Sobre Sobre a Revista Ética e boas práticas na publicação Submissões Equipe Editorial Declaração de Privacidade Contato Buscar Cadastro Acesso Início / Anúncios Anúncios Suspensão de novas…
+
+### Sobre la revista
+
+- Fuente: **Documentos y Aportes en Administración Pública y Gestión Estatal**
+- País / ciudad: **Argentina / Santa Fe**
+- Temas: **política, humanidades, ciencias sociales**
+- Puntaje estratégico: **57**
+- Estado: **permanente**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/DocumentosyAportes/about/index
+
+Sobre la revista | Documentos y Aportes en Administración Pública y Gestión Estatal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Documentos y Aportes en Administración Pública y Gestión Estatal Último número Números anteriores Acerca de Sobre la revista Estructura editorial Evaluación Contacto Envíos Avisos Buscar Registrarse Entrar Inicio / Sobre la revista…
