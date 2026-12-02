@@ -1,6 +1,6 @@
-# Dossier diario de convocatorias | 2026-11-30
+# Dossier diario de convocatorias | 2026-12-02
 
-- Nuevas: **0** | Total relevantes: **44**
+- Nuevas: **0** | Total relevantes: **43**
 
 ## Novedades del día
 
@@ -79,19 +79,6 @@ Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colo
 - Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#authorGuidelines
 
 Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
-
-### Avisos
-
-- Fuente: **Historia de la Educación. Anuario**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **12/10 (2026-12-10)**
-- Enlace: https://www.saiehe.org.ar/anuario/revista/announcement
-
-Avisos | Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Actual Archivos Avisos Envíos Política editorial Acceso abierto, derechos de autor y gratuidad Revisión por pares…
 
 ### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
 
@@ -405,7 +392,7 @@ La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar id
 - Temas: **educación, política, humanidades, ciencias sociales**
 - Puntaje estratégico: **65**
 - Estado: **abierta**
-- Cierre: **2006–2026: 20 años (2046-11-01)**
+- Cierre: **2006–2026: 20 años (2046-12-01)**
 - Enlace: https://seer.ufrgs.br/index.php/Poled/announcement/view/2254
 
 ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Avisos / ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años 2026-10-01…
@@ -434,30 +421,6 @@ Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | E
 
 Convocatorias - Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | Escuelas | Institutos Secretarías Ingresantes Buscar Buscar Buscar Facultad de Educación Buscar Buscar Institucional Institucional La Facultad Organización Institucional Secretarías y Dependencias Departamento de Comunicación Consejo Directivo Ordenanzas y Resoluciones La Facultad en los medios Plan Estratégico 2030…
 
-### Recepción continua para la edición N° 18 de la revista “del Prudente saber…”
-
-- Fuente: **Del prudente Saber**
-- País / ciudad: **Argentina / Paraná**
-- Temas: **dirección escolar, educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **70**
-- Estado: **permanente**
-- Cierre: **diciembre (2026-12-01)**
-- Enlace: https://www.fcedu.uner.edu.ar/recepcion-continua-para-la-edicion-n-18-de-la-revista-del-prudente-saber/
-
-Recepción continua para la edición N° 18 de la revista "del Prudente saber..." - Facultad de Ciencias de la Educación | UNER Saltar al contenido Universidad Nacional de Entre Ríos Facultad de Ciencias de la Educación | UNER Sitio oficial de la Facultad de Ciencias de la Educación Inicio Institucional Carreras Académica Investigación Extensión Estudiantes Buscar: Inicio Institucional Carreras Académica Investigación…
-
-### Sobre la revista
-
-- Fuente: **Cuadernos del CIESAL**
-- País / ciudad: **Argentina / Rosario**
-- Temas: **política, humanidades, ciencias sociales**
-- Puntaje estratégico: **70**
-- Estado: **permanente**
-- Cierre: **December (2026-12-01)**
-- Enlace: https://cuadernosdelciesal.unr.edu.ar/index.php/inicio/about
-
-Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Acerca de Sobre la revista Envíos Cabecera editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Sobre la revista Sobre la revista Enfoque y Alcance Cuadernos del CIESAL es una revista de periodicidad semestral (enero a junio y julio a diciembre)…
-
 ### REVISTA SAAP
 
 - Fuente: **Revista SAAP**
@@ -466,10 +429,34 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2026-12-29)**
+- Cierre: **29% Días (2026-12-31)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
+
+### Sobre la revista
+
+- Fuente: **Cuadernos del CIESAL**
+- País / ciudad: **Argentina / Rosario**
+- Temas: **política, humanidades, ciencias sociales**
+- Puntaje estratégico: **70**
+- Estado: **permanente**
+- Cierre: **from January (2027-01-01)**
+- Enlace: https://cuadernosdelciesal.unr.edu.ar/index.php/inicio/about
+
+Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Acerca de Sobre la revista Envíos Cabecera editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Sobre la revista Sobre la revista Enfoque y Alcance Cuadernos del CIESAL es una revista de periodicidad semestral (enero a junio y julio a diciembre)…
+
+### Recepción continua para la edición N° 18 de la revista “del Prudente saber…”
+
+- Fuente: **Del prudente Saber**
+- País / ciudad: **Argentina / Paraná**
+- Temas: **dirección escolar, educación, humanidades, ciencias sociales**
+- Puntaje estratégico: **70**
+- Estado: **permanente**
+- Cierre: **diciembre (2027-12-01)**
+- Enlace: https://www.fcedu.uner.edu.ar/recepcion-continua-para-la-edicion-n-18-de-la-revista-del-prudente-saber/
+
+Recepción continua para la edición N° 18 de la revista "del Prudente saber..." - Facultad de Ciencias de la Educación | UNER Saltar al contenido Universidad Nacional de Entre Ríos Facultad de Ciencias de la Educación | UNER Sitio oficial de la Facultad de Ciencias de la Educación Inicio Institucional Carreras Académica Investigación Extensión Estudiantes Buscar: Inicio Institucional Carreras Académica Investigación…
 
 ### Envíos
 
@@ -478,7 +465,7 @@ REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir a
 - Temas: **política, humanidades, ciencias sociales**
 - Puntaje estratégico: **67**
 - Estado: **permanente**
-- Cierre: **5000 (5000-11-01)**
+- Cierre: **5000 (5000-12-01)**
 - Enlace: https://revistas.untref.edu.ar/index.php/chuy/about/submissions
 
 Envíos | Chuy. Revista de Estudios Literarios Latinoamericanos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Pelcc Buscar Buscar Registrarse Entrar Inicio / Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
