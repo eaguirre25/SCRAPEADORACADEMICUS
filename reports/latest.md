@@ -1,25 +1,12 @@
-# Dossier diario de convocatorias | 2026-12-07
+# Dossier diario de convocatorias | 2026-12-08
 
-- Nuevas: **0** | Total relevantes: **44**
+- Nuevas: **0** | Total relevantes: **42**
 
 ## Novedades del día
 
 No aparecieron convocatorias nuevas respecto del historial guardado.
 
 ## Convocatorias de esta corrida
-
-### Avisos
-
-- Fuente: **Historia de la Educación. Anuario**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **12/10 (2026-12-10)**
-- Enlace: https://www.saiehe.org.ar/anuario/revista/announcement
-
-Avisos | Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Actual Archivos Avisos Envíos Lista de comprobación Política editorial Acceso abierto, derechos de autor y…
 
 ### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
 
@@ -280,7 +267,7 @@ Envíos | Latinoamericana de Estudios Educativos toggle menu Registrarse Entrar 
 - Cierre: **a una (2027-01-01)**
 - Enlace: https://www.sociohistorica.fahce.unlp.edu.ar/about/submissions
 
-Envíos | Sociohistórica Navegación principal Contenido principal Barra lateral Registrarse Entrar Toggle navigation Sociohistórica Revistas de la FaHCE Actual Avisos Archivos Acerca de Sobre la revista Envíos Equipo editorial Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes. Ir a Iniciar sesión a…
+Envíos | Sociohistórica Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Sociohistórica Revistas de la FaHCE Actual Avisos Archivos Acerca de Sobre la revista Envíos Equipo editorial Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes. Ir a Iniciar sesión a una cuenta…
 
 ### Envíos
 
@@ -306,7 +293,7 @@ Envíos | REVISTA SAAP Ir al contenido principal Ir al menú de navegación prin
 - Cierre: **a una (2027-01-01)**
 - Enlace: https://www.archivosdeciencias.fahce.unlp.edu.ar/about/submissions
 
-Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido principal Barra lateral Registrarse Entrar Toggle navigation Archivos de Ciencias de la Educación Revistas de la FaHCE Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Historia de la revista Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para…
+Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Archivos de Ciencias de la Educación Revistas de la FaHCE Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Historia de la revista Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
 
 ### Envíos
 
@@ -444,7 +431,7 @@ Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | E
 - Cierre: **from January (2027-01-01)**
 - Enlace: https://cuadernosdelciesal.unr.edu.ar/index.php/inicio/about
 
-Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Acerca de Sobre la revista Envíos Cabecera editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Sobre la revista Sobre la revista Enfoque y Alcance Cuadernos del CIESAL es una revista de periodicidad semestral (enero a junio y julio a diciembre)…
+Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Cabecera editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Sobre la revista Sobre la revista Enfoque y Alcance Cuadernos del CIESAL es una revista de periodicidad semestral (enero a junio y julio a…
 
 ### REVISTA SAAP
 
@@ -454,7 +441,7 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-05)**
+- Cierre: **29% Días (2027-01-06)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
@@ -505,18 +492,6 @@ UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación
 - Enlace: https://raigal.unvm.edu.ar/ojs/index.php/raigal/convocatorias
 
 Convocatorias | Raigal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Anteriores Acerca de Equipo editorial Sobre la revista Envíos Declaración de privacidad Preservación y archivo Contacto Indexada en... Convocatorias Avisos Buscar Registrarse Entrar Inicio / Convocatorias Convocatorias Llamado para el dossier temático de Raigal N°13 “Inteligencia…
-
-### Anuario de Historia de la Educación
-
-- Fuente: **Historia de la Educación. Anuario**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **78**
-- Estado: **permanente**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Enlace: https://www.saiehe.org.ar/anuario/revista
-
-Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al número actual Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Anuario de Historia de la Educación Actual Archivos Avisos Envíos Lista de comprobación Política…
 
 ### Historia y sociedad
 
