@@ -1,6 +1,6 @@
-# Dossier diario de convocatorias | 2026-12-11
+# Dossier diario de convocatorias | 2026-12-12
 
-- Nuevas: **0** | Total relevantes: **44**
+- Nuevas: **0** | Total relevantes: **47**
 
 ## Novedades del día
 
@@ -8,109 +8,17 @@ No aparecieron convocatorias nuevas respecto del historial guardado.
 
 ## Convocatorias de esta corrida
 
-### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
+### Educação & Sociedade
 
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
+- Fuente: **Educação & Sociedade**
+- País / ciudad: **Brasil / Campinas**
 - Temas: **educación, sociología, política, humanidades**
-- Puntaje estratégico: **82**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **11 de diciembre de 2026 (2026-12-11)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement/view/20
+- Cierre: **do (2026-12-13)**
+- Enlace: https://www.scielo.br/j/es/
 
-Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas” | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos /…
-
-### Avisos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **11 de diciembre de 2026 (2026-12-11)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement
-
-Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Avisos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **11 de diciembre de 2026 (2026-12-11)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement#pkp_content_main
-
-Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Avisos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **11 de diciembre de 2026 (2026-12-11)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement#siteNav
-
-Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Avisos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **11 de diciembre de 2026 (2026-12-11)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement#pkp_content_footer
-
-Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Avisos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **11 de diciembre de 2026 (2026-12-11)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/user/setLocale/es_ES?source=%2Findex.php%2Fanalisispracticas%2Fannouncement
-
-Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Announcements
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **11 de diciembre de 2026 (2026-12-11)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/user/setLocale/en_US?source=%2Findex.php%2Fanalisispracticas%2Fannouncement
-
-Announcements | Revista Análisis de las Prácticas Skip to main content Skip to main navigation menu Skip to site footer Open Menu Current Archives Announcements About About the Journal Submissions Editorial Team Privacy Statement Contact Search Register Login Home / Announcements Announcements Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Anúncios
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **11 de diciembre de 2026 (2026-12-11)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/user/setLocale/pt_BR?source=%2Findex.php%2Fanalisispracticas%2Fannouncement
-
-Anúncios | Revista Análisis de las Prácticas Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Atual Arquivos Anúncios Sobre Sobre a Revista Submissões Equipe Editorial Declaração de Privacidade Contato Buscar Cadastro Acesso Início / Anúncios Anúncios Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
+Educação & Sociedade Menu Brasil Lista alfabética de periódicos Lista temática de periódicos Busca Métricas (abre em nova aba) Sobre o SciELO Brasil Contatos Reportar erro SciELO.org - Rede SciELO (abre em nova aba) Coleções nacionais e temáticas (abre em nova aba) Lista alfabética de periódicos (abre em nova aba) Lista de periódicos por assunto (abre em nova aba) Busca (abre em nova aba) Métricas (abre em nova…
 
 ### Envíos
 
@@ -321,6 +229,123 @@ Envíos | De Prácticas y Discursos Ir al contenido principal Ir al menú de nav
 
 Envíos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los…
 
+### Envíos
+
+- Fuente: **Clío y Asociados**
+- País / ciudad: **Argentina / Santa Fe**
+- Temas: **educación, política, humanidades**
+- Puntaje estratégico: **58**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **a una (2027-01-01)**
+- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ClioyAsociados/es/about/submissions
+
+Envíos | Clío & Asociados. La historia enseñada Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Clío & Asociados. La historia enseñada Último número Números anteriores Acerca de La Revista Equipo editorial Evaluación Evaluadores Guía de buenas prácticas editoriales Bases de datos e índices Instituciones editoras Para autores Normas editoriales Envíos Llamados y…
+
+### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política, humanidades**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **10 de febrero de 2027 (2027-02-10)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement/view/20
+
+Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas” | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos /…
+
+### Avisos
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **10 de febrero de 2027 (2027-02-10)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement
+
+Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
+
+### Avisos
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **10 de febrero de 2027 (2027-02-10)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement#pkp_content_main
+
+Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
+
+### Avisos
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **10 de febrero de 2027 (2027-02-10)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement#siteNav
+
+Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
+
+### Avisos
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **10 de febrero de 2027 (2027-02-10)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement#pkp_content_footer
+
+Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
+
+### Avisos
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **10 de febrero de 2027 (2027-02-10)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/user/setLocale/es_ES?source=%2Findex.php%2Fanalisispracticas%2Fannouncement
+
+Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
+
+### Announcements
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **10 de febrero de 2027 (2027-02-10)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/user/setLocale/en_US?source=%2Findex.php%2Fanalisispracticas%2Fannouncement
+
+Announcements | Revista Análisis de las Prácticas Skip to main content Skip to main navigation menu Skip to site footer Open Menu Current Archives Announcements About About the Journal Submissions Editorial Team Privacy Statement Contact Search Register Login Home / Announcements Announcements Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
+
+### Anúncios
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **10 de febrero de 2027 (2027-02-10)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/user/setLocale/pt_BR?source=%2Findex.php%2Fanalisispracticas%2Fannouncement
+
+Anúncios | Revista Análisis de las Prácticas Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Atual Arquivos Anúncios Sobre Sobre a Revista Submissões Equipe Editorial Declaração de Privacidade Contato Buscar Cadastro Acesso Início / Anúncios Anúncios Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
+
 ### Propuestas de Dossier Temático
 
 - Fuente: **Revista SAAP**
@@ -372,19 +397,6 @@ Convocatoria al Dossier Perspectivas y Desafíos en la Investigación Cualitativ
 - Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement/view/11
 
 Convocatoria Dossier temático. La escuela secundaria: problemas, experiencias y perspectivas. | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / Convocatoria Dossier temático. La…
-
-### Avisos
-
-- Fuente: **Historia de la Educación. Anuario**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **76**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **28/8 (2027-08-28)**
-- Enlace: https://www.saiehe.org.ar/anuario/revista/announcement
-
-Avisos | Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Actual Archivos Avisos Envíos Lista de comprobación Política editorial Acceso abierto, derechos de autor y…
 
 ### La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar ideas en empresas
 
@@ -454,23 +466,10 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-09)**
+- Cierre: **29% Días (2027-01-10)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
-
-### Anuario de Historia de la Educación
-
-- Fuente: **Historia de la Educación. Anuario**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades**
-- Puntaje estratégico: **78**
-- Estado: **permanente**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **5-11 (2027-05-11)**
-- Enlace: https://www.saiehe.org.ar/anuario/revista
-
-Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al número actual Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Anuario de Historia de la Educación Actual Archivos Avisos Envíos Lista de comprobación Política…
 
 ### Recepción continua para la edición N° 18 de la revista “del Prudente saber…”
 
@@ -541,6 +540,29 @@ Avisos | Historia y sociedad Portal de revistas Universidad Nacional de Colombia
 
 Announcements | CONTEXTOS DE EDUCACION Skip to main content Skip to main navigation menu Skip to site footer Open Menu Current Announcements Archives Submissions Privacy Statement Política de acceso abierto Política de cargos para autores y autoras Licencia y Términos de uso Uso de herramientas de inteligencia artificial About About the Journal Editorial Team Contact Previous issues Search Register Login Home /…
 
+### Sobre la revista
+
+- Fuente: **Delito y Sociedad**
+- País / ciudad: **Argentina / Santa Fe**
+- Temas: **sociología, política, ciencias sociales**
+- Puntaje estratégico: **78**
+- Estado: **permanente**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/DelitoySociedad/about/index
+
+Sobre la revista | Delito y Sociedad Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Delito y Sociedad Último número Números anteriores Acerca de Sobre la revista Estructura editorial Contacto Indexaciones Envíos Buscar Registrarse Entrar Inicio / Sobre la revista Sobre la revista Delito y Sociedad. Revista de Ciencias Sociales es una publicación semestral,…
+
+### Para autores
+
+- Fuente: **El Taco en la Brea**
+- País / ciudad: **Argentina / Santa Fe**
+- Temas: **política, humanidades**
+- Puntaje estratégico: **64**
+- Estado: **permanente**
+- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/autores/index
+
+Para autores | El Taco en la Brea Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu El Taco en la Brea Último número Números anteriores Acerca de La Revista Buenas Prácticas Editoriales Cabecera editorial Contacto Estructura editorial Para autores Recepción de trabajos Normas de evaluación Indizaciones Buscar Registrarse Entrar Inicio / Para autores Para autores…
+
 ### Anúncios
 
 - Fuente: **Revista Exitus**
@@ -551,3 +573,15 @@ Announcements | CONTEXTOS DE EDUCACION Skip to main content Skip to main navigat
 - Enlace: https://portaldeperiodicos.ufopa.edu.br/index.php/revistaexitus/announcement
 
 Anúncios | Revista Exitus Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Atual Arquivos Indexadores Avaliadores ad hoc 2026 2025 2024 2023 2022 2021 2020 2019 Template Anúncios Sobre Sobre a Revista Ética e boas práticas na publicação Submissões Equipe Editorial Declaração de Privacidade Contato Buscar Cadastro Acesso Início / Anúncios Anúncios Suspensão de novas…
+
+### Sobre la revista
+
+- Fuente: **Documentos y Aportes en Administración Pública y Gestión Estatal**
+- País / ciudad: **Argentina / Santa Fe**
+- Temas: **política, humanidades, ciencias sociales**
+- Puntaje estratégico: **57**
+- Estado: **permanente**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/DocumentosyAportes/about/index
+
+Sobre la revista | Documentos y Aportes en Administración Pública y Gestión Estatal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Documentos y Aportes en Administración Pública y Gestión Estatal Último número Números anteriores Acerca de Sobre la revista Estructura editorial Evaluación Contacto Envíos Avisos Buscar Registrarse Entrar Inicio / Sobre la revista…
