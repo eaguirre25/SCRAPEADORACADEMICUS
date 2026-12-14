@@ -1,6 +1,6 @@
-# Dossier diario de convocatorias | 2026-12-13
+# Dossier diario de convocatorias | 2026-12-14
 
-- Nuevas: **0** | Total relevantes: **43**
+- Nuevas: **0** | Total relevantes: **40**
 
 ## Novedades del día
 
@@ -166,19 +166,6 @@ Envíos | Latinoamericana de Estudios Educativos toggle menu Registrarse Entrar 
 
 ### Envíos
 
-- Fuente: **Sociohistórica**
-- País / ciudad: **Argentina / La Plata**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **79**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://www.sociohistorica.fahce.unlp.edu.ar/about/submissions
-
-Envíos | Sociohistórica Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Sociohistórica Revistas de la FaHCE Actual Avisos Archivos Acerca de Sobre la revista Envíos Equipo editorial Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes. Ir a Iniciar sesión a una cuenta…
-
-### Envíos
-
 - Fuente: **Revista SAAP**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, política**
@@ -189,19 +176,6 @@ Envíos | Sociohistórica Navegación principal Contenido principal Barra latera
 - Enlace: https://revista.saap.org.ar/index.php/revista/about/submissions
 
 Envíos | REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de…
-
-### Envíos
-
-- Fuente: **Archivos de Ciencias de la Educación**
-- País / ciudad: **Argentina / La Plata**
-- Temas: **educación, política, humanidades**
-- Puntaje estratégico: **68**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://www.archivosdeciencias.fahce.unlp.edu.ar/about/submissions
-
-Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Archivos de Ciencias de la Educación Revistas de la FaHCE Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Historia de la revista Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
 
 ### Envíos
 
@@ -453,7 +427,7 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-11)**
+- Cierre: **29% Días (2027-01-12)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
@@ -493,17 +467,6 @@ Envíos | Chuy. Revista de Estudios Literarios Latinoamericanos Ir al contenido 
 - Enlace: https://fh.mdp.edu.ar/revistas/index.php/r_educ/index
 
 UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica…
-
-### Convocatorias
-
-- Fuente: **Raigal**
-- País / ciudad: **Argentina / Villa María**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **70**
-- Estado: **permanente**
-- Enlace: https://raigal.unvm.edu.ar/ojs/index.php/raigal/convocatorias
-
-Convocatorias | Raigal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Anteriores Acerca de Equipo editorial Sobre la revista Envíos Declaración de privacidad Preservación y archivo Contacto Indexada en... Convocatorias Avisos Buscar Registrarse Entrar Inicio / Convocatorias Convocatorias Llamado para el dossier temático de Raigal N°13 “Inteligencia…
 
 ### Historia y sociedad
 
