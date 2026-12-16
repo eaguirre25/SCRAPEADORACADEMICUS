@@ -1,10 +1,10 @@
 {
   "metrics": {
-    "generated_at": "2026-12-16T04:20:42.837306+00:00",
-    "total_items": 47,
+    "generated_at": "2026-12-16T19:28:03.210155+00:00",
+    "total_items": 49,
     "new_items": 0,
     "open_with_deadline": 39,
-    "permanent_items": 8,
+    "permanent_items": 10,
     "source_count": 5195,
     "source_count_scraped": 2079,
     "url_confidence_counts": {
@@ -13,70 +13,22 @@
       "low": 0
     },
     "active_sources": 12,
-    "permanent_sources": 11,
+    "permanent_sources": 12,
     "reopening_sources": 0,
-    "sin_convocatoria": 5172,
-    "dossier_count": 23,
+    "sin_convocatoria": 5171,
+    "dossier_count": 24,
     "especial_count": 0,
     "cerrada_count": 0,
     "call_type_counts": {
-      "convocatoria": 16,
-      "dossier": 23,
-      "continua": 8
+      "convocatoria": 15,
+      "dossier": 24,
+      "continua": 10
     },
-    "next_deadline_title": "Educação & Sociedade",
+    "next_deadline_title": "Envíos",
     "next_deadline_iso": "2026-12-20",
-    "next_deadline_url": "https://www.scielo.br/j/es/"
+    "next_deadline_url": "https://seer.ufrgs.br/index.php/Poled/about/submissions"
   },
   "items": [
-    {
-      "source_name": "Educação & Sociedade",
-      "source_url": "https://www.scielo.br/j/es/",
-      "title": "Educação & Sociedade",
-      "url": "https://www.scielo.br/j/es/",
-      "region": "Brasil",
-      "language": "pt",
-      "tags": [
-        "educação",
-        "sociedade",
-        "política educacional"
-      ],
-      "summary": "Educação & Sociedade Menu Brasil Lista alfabética de periódicos Lista temática de periódicos Busca Métricas (abre em nova aba) Sobre o SciELO Brasil Contatos Reportar erro SciELO.org - Rede SciELO (abre em nova aba) Coleções nacionais e temáticas (abre em nova aba) Lista alfabética de periódicos (abre em nova aba) Lista de periódicos por assunto (abre em nova aba) Busca (abre em nova aba) Métricas (abre em nova…",
-      "score": 8.8,
-      "deadline_text": "do",
-      "deadline_iso": "2026-12-20",
-      "publication_date_text": null,
-      "publication_date_iso": null,
-      "status": "abierta",
-      "country": "Brasil",
-      "city": "Campinas",
-      "latitude": -22.9056,
-      "longitude": -47.0608,
-      "call_mode": "deadline",
-      "source_kind": "revista",
-      "themes": [
-        "educación",
-        "sociología",
-        "política",
-        "humanidades"
-      ],
-      "strategic_score": 74,
-      "urgency": "crítica",
-      "days_left": 4,
-      "dossier_topic": "Educação & Sociedade",
-      "quartile": null,
-      "quality_label": null,
-      "quality_source": null,
-      "sjr": null,
-      "h_index": null,
-      "open_access": false,
-      "issn": "1678-4626",
-      "latindex_catalogada": false,
-      "latindex_subtemas": [],
-      "call_type": "convocatoria",
-      "url_confidence": "",
-      "is_new": false
-    },
     {
       "source_name": "Políticas Educativas – PolEd",
       "source_url": "https://seer.ufrgs.br/poled",
@@ -1695,6 +1647,54 @@
       "is_new": false
     },
     {
+      "source_name": "Historia de la Educación. Anuario",
+      "source_url": "https://www.saiehe.org.ar/anuario/revista",
+      "title": "Avisos",
+      "url": "https://www.saiehe.org.ar/anuario/revista/announcement",
+      "region": "Argentina",
+      "language": "es",
+      "tags": [
+        "historia de la educación",
+        "educación"
+      ],
+      "summary": "Avisos | Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Actual Avisos Archivos Política editorial Acceso abierto, derechos de autor y gratuidad Revisión por pares…",
+      "score": 11.2,
+      "deadline_text": "28/8",
+      "deadline_iso": "2027-08-28",
+      "publication_date_text": null,
+      "publication_date_iso": null,
+      "status": "abierta",
+      "country": "Argentina",
+      "city": "Buenos Aires",
+      "latitude": -34.6037,
+      "longitude": -58.3816,
+      "call_mode": "deadline",
+      "source_kind": "revista",
+      "themes": [
+        "educación",
+        "sociología",
+        "política",
+        "humanidades",
+        "ciencias sociales"
+      ],
+      "strategic_score": 76,
+      "urgency": "abierta",
+      "days_left": 255,
+      "dossier_topic": "Avisos",
+      "quartile": null,
+      "quality_label": "NBRA",
+      "quality_source": "CAICYT-CONICET",
+      "sjr": null,
+      "h_index": null,
+      "open_access": false,
+      "issn": "2313-9277",
+      "latindex_catalogada": false,
+      "latindex_subtemas": [],
+      "call_type": "dossier",
+      "url_confidence": "",
+      "is_new": false
+    },
+    {
       "source_name": "Traslaciones / convocatoria UNCuyo",
       "source_url": "https://educacion.uncuyo.edu.ar/oportunidad-para-participar-en-revista-cientifica-de-lectura-y-escritura",
       "title": "La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar ideas en empresas",
@@ -1983,6 +1983,53 @@
       "is_new": false
     },
     {
+      "source_name": "Historia de la Educación. Anuario",
+      "source_url": "https://www.saiehe.org.ar/anuario/revista",
+      "title": "Anuario de Historia de la Educación",
+      "url": "https://www.saiehe.org.ar/anuario/revista",
+      "region": "Argentina",
+      "language": "es",
+      "tags": [
+        "historia de la educación",
+        "educación"
+      ],
+      "summary": "Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al número actual Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Anuario de Historia de la Educación Actual Avisos Archivos Política editorial Acceso abierto, derechos…",
+      "score": 10.4,
+      "deadline_text": "5-11",
+      "deadline_iso": "2027-05-11",
+      "publication_date_text": null,
+      "publication_date_iso": null,
+      "status": "permanente",
+      "country": "Argentina",
+      "city": "Buenos Aires",
+      "latitude": -34.6037,
+      "longitude": -58.3816,
+      "call_mode": "permanent",
+      "source_kind": "revista",
+      "themes": [
+        "educación",
+        "sociología",
+        "política",
+        "humanidades"
+      ],
+      "strategic_score": 78,
+      "urgency": "continua",
+      "days_left": null,
+      "dossier_topic": "Anuario de Historia de la Educación",
+      "quartile": null,
+      "quality_label": "NBRA",
+      "quality_source": "CAICYT-CONICET",
+      "sjr": null,
+      "h_index": null,
+      "open_access": false,
+      "issn": "2313-9277",
+      "latindex_catalogada": false,
+      "latindex_subtemas": [],
+      "call_type": "continua",
+      "url_confidence": "",
+      "is_new": false
+    },
+    {
       "source_name": "Del prudente Saber",
       "source_url": "https://www.fcedu.uner.edu.ar/recepcion-continua-para-la-edicion-n-18-de-la-revista-del-prudente-saber/",
       "title": "Recepción continua para la edición N° 18 de la revista “del Prudente saber…”",
@@ -1995,7 +2042,7 @@
         "recepción continua"
       ],
       "summary": "Recepción continua para la edición N° 18 de la revista \"del Prudente saber...\" - Facultad de Ciencias de la Educación | UNER Saltar al contenido Universidad Nacional de Entre Ríos Facultad de Ciencias de la Educación | UNER Sitio oficial de la Facultad de Ciencias de la Educación Inicio Institucional Carreras Académica Investigación Extensión Estudiantes Buscar: Inicio Institucional Carreras Académica Investigación…",
-      "score": 9.6,
+      "score": 15.6,
       "deadline_text": "diciembre",
       "deadline_iso": "2027-12-01",
       "publication_date_text": "2023-10-26T16:29:50+00:00",
@@ -2010,6 +2057,7 @@
       "themes": [
         "dirección escolar",
         "educación",
+        "política",
         "humanidades",
         "ciencias sociales"
       ],
@@ -2071,6 +2119,52 @@
       "h_index": null,
       "open_access": false,
       "issn": null,
+      "latindex_catalogada": false,
+      "latindex_subtemas": [],
+      "call_type": "continua",
+      "url_confidence": "",
+      "is_new": false
+    },
+    {
+      "source_name": "Revista de educación (Mar del Plata)",
+      "source_url": "https://fh.mdp.edu.ar/revistas/index.php/r_educ/index",
+      "title": "https://fh.mdp.edu.ar/revistas/index.php/r_educ/index",
+      "url": "https://fh.mdp.edu.ar/revistas/index.php/r_educ/index",
+      "region": "Argentina",
+      "language": "es",
+      "tags": [
+        "educación",
+        "pedagogía"
+      ],
+      "summary": "UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica…",
+      "score": 15.2,
+      "deadline_text": null,
+      "deadline_iso": null,
+      "publication_date_text": null,
+      "publication_date_iso": null,
+      "status": "permanente",
+      "country": "Argentina",
+      "city": "Mar del Plata",
+      "latitude": -38.0055,
+      "longitude": -57.5426,
+      "call_mode": "permanent",
+      "source_kind": "revista",
+      "themes": [
+        "educación",
+        "sociología",
+        "humanidades"
+      ],
+      "strategic_score": 78,
+      "urgency": "continua",
+      "days_left": null,
+      "dossier_topic": "https://fh.mdp.edu.ar/revistas/index.php/r_educ/index",
+      "quartile": null,
+      "quality_label": "NBRA",
+      "quality_source": "CAICYT-CONICET",
+      "sjr": null,
+      "h_index": null,
+      "open_access": false,
+      "issn": "1853-1326",
       "latindex_catalogada": false,
       "latindex_subtemas": [],
       "call_type": "continua",
@@ -2270,54 +2364,6 @@
     }
   ],
   "upcoming": [
-    {
-      "source_name": "Educação & Sociedade",
-      "source_url": "https://www.scielo.br/j/es/",
-      "title": "Educação & Sociedade",
-      "url": "https://www.scielo.br/j/es/",
-      "region": "Brasil",
-      "language": "pt",
-      "tags": [
-        "educação",
-        "sociedade",
-        "política educacional"
-      ],
-      "summary": "Educação & Sociedade Menu Brasil Lista alfabética de periódicos Lista temática de periódicos Busca Métricas (abre em nova aba) Sobre o SciELO Brasil Contatos Reportar erro SciELO.org - Rede SciELO (abre em nova aba) Coleções nacionais e temáticas (abre em nova aba) Lista alfabética de periódicos (abre em nova aba) Lista de periódicos por assunto (abre em nova aba) Busca (abre em nova aba) Métricas (abre em nova…",
-      "score": 8.8,
-      "deadline_text": "do",
-      "deadline_iso": "2026-12-20",
-      "publication_date_text": null,
-      "publication_date_iso": null,
-      "status": "abierta",
-      "country": "Brasil",
-      "city": "Campinas",
-      "latitude": -22.9056,
-      "longitude": -47.0608,
-      "call_mode": "deadline",
-      "source_kind": "revista",
-      "themes": [
-        "educación",
-        "sociología",
-        "política",
-        "humanidades"
-      ],
-      "strategic_score": 74,
-      "urgency": "crítica",
-      "days_left": 4,
-      "dossier_topic": "Educação & Sociedade",
-      "quartile": null,
-      "quality_label": null,
-      "quality_source": null,
-      "sjr": null,
-      "h_index": null,
-      "open_access": false,
-      "issn": "1678-4626",
-      "latindex_catalogada": false,
-      "latindex_subtemas": [],
-      "call_type": "convocatoria",
-      "url_confidence": "",
-      "is_new": false
-    },
     {
       "source_name": "Políticas Educativas – PolEd",
       "source_url": "https://seer.ufrgs.br/poled",
@@ -2747,6 +2793,53 @@
       "call_type": "dossier",
       "url_confidence": "",
       "is_new": false
+    },
+    {
+      "source_name": "Revista Iberoamericana de Educación",
+      "source_url": "https://rieoei.org/RIE",
+      "title": "Convocatoria para el monográfico \"Salud mental y educación en la infancia y adolescencia iberoamericana\"",
+      "url": "https://rieoei.org/index.php/RIE/announcement/view/45",
+      "region": "Iberoamérica",
+      "language": "es",
+      "tags": [
+        "educación",
+        "política educativa",
+        "democracia"
+      ],
+      "summary": "Convocatoria para el monográfico \"Salud mental y educación en la infancia y adolescencia iberoamericana\" | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada…",
+      "score": 12.0,
+      "deadline_text": "ene",
+      "deadline_iso": "2027-01-01",
+      "publication_date_text": null,
+      "publication_date_iso": null,
+      "status": "abierta",
+      "country": "España",
+      "city": "Madrid",
+      "latitude": 40.4168,
+      "longitude": -3.7038,
+      "call_mode": "deadline",
+      "source_kind": "revista",
+      "themes": [
+        "educación",
+        "política",
+        "ciencias sociales"
+      ],
+      "strategic_score": 71,
+      "urgency": "próxima",
+      "days_left": 16,
+      "dossier_topic": "para el monográfico \"Salud mental y educación en la infancia y adolescencia iberoamericana\"",
+      "quartile": null,
+      "quality_label": null,
+      "quality_source": null,
+      "sjr": null,
+      "h_index": null,
+      "open_access": false,
+      "issn": "1022-6508",
+      "latindex_catalogada": false,
+      "latindex_subtemas": [],
+      "call_type": "dossier",
+      "url_confidence": "",
+      "is_new": false
     }
   ],
   "top_strategic": [
@@ -2840,6 +2933,99 @@
       "h_index": null,
       "open_access": false,
       "issn": "1853-6263",
+      "latindex_catalogada": false,
+      "latindex_subtemas": [],
+      "call_type": "continua",
+      "url_confidence": "",
+      "is_new": false
+    },
+    {
+      "source_name": "Historia de la Educación. Anuario",
+      "source_url": "https://www.saiehe.org.ar/anuario/revista",
+      "title": "Anuario de Historia de la Educación",
+      "url": "https://www.saiehe.org.ar/anuario/revista",
+      "region": "Argentina",
+      "language": "es",
+      "tags": [
+        "historia de la educación",
+        "educación"
+      ],
+      "summary": "Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al número actual Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Anuario de Historia de la Educación Actual Avisos Archivos Política editorial Acceso abierto, derechos…",
+      "score": 10.4,
+      "deadline_text": "5-11",
+      "deadline_iso": "2027-05-11",
+      "publication_date_text": null,
+      "publication_date_iso": null,
+      "status": "permanente",
+      "country": "Argentina",
+      "city": "Buenos Aires",
+      "latitude": -34.6037,
+      "longitude": -58.3816,
+      "call_mode": "permanent",
+      "source_kind": "revista",
+      "themes": [
+        "educación",
+        "sociología",
+        "política",
+        "humanidades"
+      ],
+      "strategic_score": 78,
+      "urgency": "continua",
+      "days_left": null,
+      "dossier_topic": "Anuario de Historia de la Educación",
+      "quartile": null,
+      "quality_label": "NBRA",
+      "quality_source": "CAICYT-CONICET",
+      "sjr": null,
+      "h_index": null,
+      "open_access": false,
+      "issn": "2313-9277",
+      "latindex_catalogada": false,
+      "latindex_subtemas": [],
+      "call_type": "continua",
+      "url_confidence": "",
+      "is_new": false
+    },
+    {
+      "source_name": "Revista de educación (Mar del Plata)",
+      "source_url": "https://fh.mdp.edu.ar/revistas/index.php/r_educ/index",
+      "title": "https://fh.mdp.edu.ar/revistas/index.php/r_educ/index",
+      "url": "https://fh.mdp.edu.ar/revistas/index.php/r_educ/index",
+      "region": "Argentina",
+      "language": "es",
+      "tags": [
+        "educación",
+        "pedagogía"
+      ],
+      "summary": "UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica…",
+      "score": 15.2,
+      "deadline_text": null,
+      "deadline_iso": null,
+      "publication_date_text": null,
+      "publication_date_iso": null,
+      "status": "permanente",
+      "country": "Argentina",
+      "city": "Mar del Plata",
+      "latitude": -38.0055,
+      "longitude": -57.5426,
+      "call_mode": "permanent",
+      "source_kind": "revista",
+      "themes": [
+        "educación",
+        "sociología",
+        "humanidades"
+      ],
+      "strategic_score": 78,
+      "urgency": "continua",
+      "days_left": null,
+      "dossier_topic": "https://fh.mdp.edu.ar/revistas/index.php/r_educ/index",
+      "quartile": null,
+      "quality_label": "NBRA",
+      "quality_source": "CAICYT-CONICET",
+      "sjr": null,
+      "h_index": null,
+      "open_access": false,
+      "issn": "1853-1326",
       "latindex_catalogada": false,
       "latindex_subtemas": [],
       "call_type": "continua",
@@ -3222,124 +3408,28 @@
       "call_type": "dossier",
       "url_confidence": "",
       "is_new": false
-    },
-    {
-      "source_name": "Revista Análisis de las Prácticas",
-      "source_url": "https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement",
-      "title": "Convocatoria a Dossier temático “La dimensión colectiva del trabajo docente”",
-      "url": "https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement/view/13",
-      "region": "Argentina",
-      "language": "es",
-      "tags": [
-        "trabajo docente",
-        "prácticas educativas",
-        "escuela"
-      ],
-      "summary": "Convocatoria a Dossier temático “La dimensión colectiva del trabajo docente” | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / Convocatoria a Dossier temático “La dimensión…",
-      "score": 12.4,
-      "deadline_text": "05-06",
-      "deadline_iso": "2027-05-06",
-      "publication_date_text": null,
-      "publication_date_iso": null,
-      "status": "abierta",
-      "country": "Argentina",
-      "city": "Buenos Aires",
-      "latitude": -34.6037,
-      "longitude": -58.3816,
-      "call_mode": "deadline",
-      "source_kind": "revista",
-      "themes": [
-        "educación",
-        "sociología",
-        "política"
-      ],
-      "strategic_score": 76,
-      "urgency": "abierta",
-      "days_left": 141,
-      "dossier_topic": "a Dossier temático “La dimensión colectiva del trabajo docente”",
-      "quartile": null,
-      "quality_label": "NBRA",
-      "quality_source": "CAICYT-CONICET",
-      "sjr": null,
-      "h_index": null,
-      "open_access": false,
-      "issn": null,
-      "latindex_catalogada": false,
-      "latindex_subtemas": [],
-      "call_type": "dossier",
-      "url_confidence": "",
-      "is_new": false
-    },
-    {
-      "source_name": "De Prácticas y Discursos",
-      "source_url": "https://revistas.unne.edu.ar/index.php/dpd/announcement",
-      "title": "Convocatoria al Dossier Perspectivas y Desafíos en la Investigación Cualitativa: Método y Experiencias.",
-      "url": "https://revistas.unne.edu.ar/index.php/dpd/announcement/view/37",
-      "region": "Argentina",
-      "language": "es",
-      "tags": [
-        "ciencias sociales",
-        "educación",
-        "territorio"
-      ],
-      "summary": "Convocatoria al Dossier Perspectivas y Desafíos en la Investigación Cualitativa: Método y Experiencias. | De Prácticas y Discursos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / Convocatoria al Dossier…",
-      "score": 7.6,
-      "deadline_text": "15 de mayo del 2027",
-      "deadline_iso": "2027-05-15",
-      "publication_date_text": null,
-      "publication_date_iso": null,
-      "status": "abierta",
-      "country": "Argentina",
-      "city": "Corrientes",
-      "latitude": -27.4692,
-      "longitude": -58.8306,
-      "call_mode": "deadline",
-      "source_kind": "revista",
-      "themes": [
-        "educación",
-        "sociología",
-        "política",
-        "humanidades",
-        "ciencias sociales"
-      ],
-      "strategic_score": 76,
-      "urgency": "abierta",
-      "days_left": 150,
-      "dossier_topic": "al Dossier Perspectivas y Desafíos en la Investigación Cualitativa: Método y Experiencias",
-      "quartile": null,
-      "quality_label": "NBRA",
-      "quality_source": "CAICYT-CONICET",
-      "sjr": null,
-      "h_index": null,
-      "open_access": false,
-      "issn": "2250-6942",
-      "latindex_catalogada": false,
-      "latindex_subtemas": [],
-      "call_type": "dossier",
-      "url_confidence": "",
-      "is_new": false
     }
   ],
   "theme_counts": [
     {
       "theme": "política",
-      "count": 46
+      "count": 48
     },
     {
       "theme": "educación",
-      "count": 39
+      "count": 41
     },
     {
       "theme": "humanidades",
-      "count": 28
+      "count": 30
     },
     {
       "theme": "sociología",
-      "count": 24
+      "count": 26
     },
     {
       "theme": "ciencias sociales",
-      "count": 22
+      "count": 23
     },
     {
       "theme": "dirección escolar",
@@ -3349,11 +3439,11 @@
   "country_counts": [
     {
       "country": "Argentina",
-      "count": 26
+      "count": 29
     },
     {
       "country": "Brasil",
-      "count": 9
+      "count": 8
     },
     {
       "country": "Colombia",
@@ -3367,25 +3457,25 @@
   "quartile_counts": [
     {
       "label": "Sin dato",
-      "count": 29
+      "count": 28
     },
     {
       "label": "NBRA",
-      "count": 18
+      "count": 21
     }
   ],
   "call_type_counts": [
     {
       "type": "dossier",
-      "count": 23
+      "count": 24
     },
     {
       "type": "convocatoria",
-      "count": 16
+      "count": 15
     },
     {
       "type": "continua",
-      "count": 8
+      "count": 10
     }
   ],
   "source_catalog": [
@@ -3942,10 +4032,10 @@
       "h_index": null,
       "open_access": false,
       "latindex_catalogada": false,
-      "status": "sin convocatoria visible",
+      "status": "activa hoy",
       "reopen_date": null,
-      "items_detected": 0,
-      "call_type_detected": "—",
+      "items_detected": 2,
+      "call_type_detected": "continua",
       "url_confidence": ""
     },
     {
@@ -4185,10 +4275,10 @@
       "h_index": null,
       "open_access": false,
       "latindex_catalogada": false,
-      "status": "sin convocatoria visible",
+      "status": "recepcion continua",
       "reopen_date": null,
-      "items_detected": 0,
-      "call_type_detected": "—",
+      "items_detected": 1,
+      "call_type_detected": "continua",
       "url_confidence": ""
     },
     {
@@ -7091,17 +7181,17 @@
         "sociedade",
         "política educacional"
       ],
-      "quality_label": null,
+      "quality_label": "—",
       "quartile": null,
       "quality_source": null,
       "sjr": null,
       "h_index": null,
       "open_access": false,
       "latindex_catalogada": false,
-      "status": "activa hoy",
+      "status": "sin convocatoria visible",
       "reopen_date": null,
-      "items_detected": 1,
-      "call_type_detected": "convocatoria",
+      "items_detected": 0,
+      "call_type_detected": "—",
       "url_confidence": ""
     },
     {
