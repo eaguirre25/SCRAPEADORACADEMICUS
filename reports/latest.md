@@ -1,80 +1,10 @@
-# Dossier diario de convocatorias | 2026-12-15
+# Dossier diario de convocatorias | 2026-12-16
 
-- Nuevas: **6** | Total relevantes: **46**
+- Nuevas: **0** | Total relevantes: **47**
 
 ## Novedades del día
 
-### Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **mon (2026-12-21)**
-- Enlace: https://rieoei.org/index.php/RIE/announcement/view/11
-
-Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la…
-
-### Convocatoria para el monográfico "Salud mental y educación en la infancia y adolescencia iberoamericana"
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **71**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/index.php/RIE/announcement/view/45
-
-Convocatoria para el monográfico "Salud mental y educación en la infancia y adolescencia iberoamericana" | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada…
-
-### Revista Iberoamericana de Educación
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **71**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/RIE
-
-Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Revista Iberoamericana de Educación Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE…
-
-### Revista Iberoamericana de Educación
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **71**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/RIE#homepageAnnouncements
-
-Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Revista Iberoamericana de Educación Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE…
-
-### Envíos
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **71**
-- Estado: **abierta**
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://rieoei.org/index.php/RIE/about/submissions
-
-Envíos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE Entrar Inicio / Envíos Envíos El registro y el inicio de sesión…
-
-### Avisos
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **71**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/index.php/RIE/announcement
-
-Avisos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE Entrar Inicio / Avisos Avisos Convocatoria para el monográfico…
+No aparecieron convocatorias nuevas respecto del historial guardado.
 
 ## Convocatorias de esta corrida
 
@@ -296,6 +226,19 @@ Envíos | Latinoamericana de Estudios Educativos toggle menu Registrarse Entrar 
 
 ### Envíos
 
+- Fuente: **Sociohistórica**
+- País / ciudad: **Argentina / La Plata**
+- Temas: **educación, sociología, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **79**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **a una (2027-01-01)**
+- Enlace: https://www.sociohistorica.fahce.unlp.edu.ar/about/submissions
+
+Envíos | Sociohistórica Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Sociohistórica Revistas de la FaHCE Actual Avisos Archivos Acerca de Sobre la revista Envíos Equipo editorial Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes. Ir a Iniciar sesión a una cuenta…
+
+### Envíos
+
 - Fuente: **Revista SAAP**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, política**
@@ -306,6 +249,19 @@ Envíos | Latinoamericana de Estudios Educativos toggle menu Registrarse Entrar 
 - Enlace: https://revista.saap.org.ar/index.php/revista/about/submissions
 
 Envíos | REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de…
+
+### Envíos
+
+- Fuente: **Archivos de Ciencias de la Educación**
+- País / ciudad: **Argentina / La Plata**
+- Temas: **educación, política, humanidades**
+- Puntaje estratégico: **68**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **a una (2027-01-01)**
+- Enlace: https://www.archivosdeciencias.fahce.unlp.edu.ar/about/submissions
+
+Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Archivos de Ciencias de la Educación Revistas de la FaHCE Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Historia de la revista Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
 
 ### Envíos
 
@@ -557,7 +513,7 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-13)**
+- Cierre: **29% Días (2027-01-14)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
@@ -585,18 +541,6 @@ Recepción continua para la edición N° 18 de la revista "del Prudente saber...
 - Enlace: https://revistas.untref.edu.ar/index.php/chuy/about/submissions
 
 Envíos | Chuy. Revista de Estudios Literarios Latinoamericanos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Pelcc Buscar Buscar Registrarse Entrar Inicio / Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
-
-### https://fh.mdp.edu.ar/revistas/index.php/r_educ/index
-
-- Fuente: **Revista de educación (Mar del Plata)**
-- País / ciudad: **Argentina / Mar del Plata**
-- Temas: **educación, sociología, humanidades**
-- Puntaje estratégico: **78**
-- Estado: **permanente**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Enlace: https://fh.mdp.edu.ar/revistas/index.php/r_educ/index
-
-UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica…
 
 ### Convocatorias
 
