@@ -1,12 +1,47 @@
-# Dossier diario de convocatorias | 2026-12-16
+# Dossier diario de convocatorias | 2026-12-17
 
-- Nuevas: **0** | Total relevantes: **49**
+- Nuevas: **1** | Total relevantes: **50**
 
 ## Novedades del día
 
-No aparecieron convocatorias nuevas respecto del historial guardado.
+### https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/announcement
+
+- Fuente: **Revista de educación (Mar del Plata)**
+- País / ciudad: **Argentina / Mar del Plata**
+- Temas: **educación, humanidades, ciencias sociales**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **39 (2039-12-01)**
+- Enlace: https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/announcement
+
+Avisos Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica docencia educación educación superior enseñanza escuela secundaria evaluación…
 
 ## Convocatorias de esta corrida
+
+### Announcements
+
+- Fuente: **Revista de Estudos Aplicados em Educação**
+- País / ciudad: **Brasil / São Caetano do Sul**
+- Temas: **otras**
+- Puntaje estratégico: **41**
+- Estado: **abierta**
+- Cierre: **2026-12-17 (2026-12-17)**
+- Enlace: https://seer.uscs.edu.br/index.php/revista_estudos_aplicados/pt_BR/user/setLocale/en?source=seer.uscs.edu.br%2Findex.php%2Frevista_estudos_aplicados%2Fpt_BR%2Fannouncement%2Findex
+
+Announcements | Revista de Estudos Aplicados em Educação Skip to main content Skip to main navigation menu Skip to site footer Open Menu About About the Journal Editorial Masthead Contact Submissions Privacy Statement Current Archives Announcements Indexadores Search Register Login Home / Announcements Announcements CHAMADA DE ARTIGOS Suspensão temporária das submissões 2026-12-17 A Revista de Estudos Aplicados em…
+
+### Educação & Sociedade
+
+- Fuente: **Educação & Sociedade**
+- País / ciudad: **Brasil / Campinas**
+- Temas: **educación, sociología, política, humanidades**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **do (2026-12-20)**
+- Enlace: https://www.scielo.br/j/es/
+
+Educação & Sociedade Menu Brasil Lista alfabética de periódicos Lista temática de periódicos Busca Métricas (abre em nova aba) Sobre o SciELO Brasil Contatos Reportar erro SciELO.org - Rede SciELO (abre em nova aba) Coleções nacionais e temáticas (abre em nova aba) Lista alfabética de periódicos (abre em nova aba) Lista de periódicos por assunto (abre em nova aba) Busca (abre em nova aba) Métricas (abre em nova…
 
 ### Envíos
 
@@ -433,19 +468,6 @@ Convocatoria al Dossier Perspectivas y Desafíos en la Investigación Cualitativ
 
 Convocatoria Dossier temático. La escuela secundaria: problemas, experiencias y perspectivas. | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / Convocatoria Dossier temático. La…
 
-### Avisos
-
-- Fuente: **Historia de la Educación. Anuario**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **76**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **28/8 (2027-08-28)**
-- Enlace: https://www.saiehe.org.ar/anuario/revista/announcement
-
-Avisos | Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Actual Avisos Archivos Política editorial Acceso abierto, derechos de autor y gratuidad Revisión por pares…
-
 ### La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar ideas en empresas
 
 - Fuente: **Traslaciones / convocatoria UNCuyo**
@@ -457,6 +479,19 @@ Avisos | Anuario de Historia de la Educación Historia de la Educación Anuario 
 - Enlace: https://educacion.uncuyo.edu.ar/la-incubadora-de-empresas-uncuyo-abre-una-nueva-convocatoria-para-transformar-ideas-en-empresas
 
 La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar ideas en empresas - Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | Escuelas | Institutos Secretarías Ingresantes Buscar Buscar Buscar Facultad de Educación Buscar Buscar Institucional Institucional La Facultad Organización Institucional Secretarías y Dependencias Departamento de Comunicación Consejo…
+
+### https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/announcement
+
+- Fuente: **Revista de educación (Mar del Plata)**
+- País / ciudad: **Argentina / Mar del Plata**
+- Temas: **educación, humanidades, ciencias sociales**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **39 (2039-12-01)**
+- Enlace: https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/announcement
+
+Avisos Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica docencia educación educación superior enseñanza escuela secundaria evaluación…
 
 ### ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años
 
@@ -514,23 +549,10 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-14)**
+- Cierre: **29% Días (2027-01-15)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
-
-### Anuario de Historia de la Educación
-
-- Fuente: **Historia de la Educación. Anuario**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades**
-- Puntaje estratégico: **78**
-- Estado: **permanente**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **5-11 (2027-05-11)**
-- Enlace: https://www.saiehe.org.ar/anuario/revista
-
-Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al número actual Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Anuario de Historia de la Educación Actual Avisos Archivos Política editorial Acceso abierto, derechos…
 
 ### Recepción continua para la edición N° 18 de la revista “del Prudente saber…”
 
@@ -544,6 +566,19 @@ Anuario de Historia de la Educación Historia de la Educación Anuario Investiga
 
 Recepción continua para la edición N° 18 de la revista "del Prudente saber..." - Facultad de Ciencias de la Educación | UNER Saltar al contenido Universidad Nacional de Entre Ríos Facultad de Ciencias de la Educación | UNER Sitio oficial de la Facultad de Ciencias de la Educación Inicio Institucional Carreras Académica Investigación Extensión Estudiantes Buscar: Inicio Institucional Carreras Académica Investigación…
 
+### https://fh.mdp.edu.ar/revistas/index.php/r_educ/index
+
+- Fuente: **Revista de educación (Mar del Plata)**
+- País / ciudad: **Argentina / Mar del Plata**
+- Temas: **educación, sociología, humanidades**
+- Puntaje estratégico: **78**
+- Estado: **permanente**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **39 (2039-12-01)**
+- Enlace: https://fh.mdp.edu.ar/revistas/index.php/r_educ/index
+
+UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica…
+
 ### Envíos
 
 - Fuente: **Chuy. Revista de Estudios Literarios Latinoamericanos**
@@ -555,18 +590,6 @@ Recepción continua para la edición N° 18 de la revista "del Prudente saber...
 - Enlace: https://revistas.untref.edu.ar/index.php/chuy/about/submissions
 
 Envíos | Chuy. Revista de Estudios Literarios Latinoamericanos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Pelcc Buscar Buscar Registrarse Entrar Inicio / Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
-
-### https://fh.mdp.edu.ar/revistas/index.php/r_educ/index
-
-- Fuente: **Revista de educación (Mar del Plata)**
-- País / ciudad: **Argentina / Mar del Plata**
-- Temas: **educación, sociología, humanidades**
-- Puntaje estratégico: **78**
-- Estado: **permanente**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Enlace: https://fh.mdp.edu.ar/revistas/index.php/r_educ/index
-
-UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica…
 
 ### Convocatorias
 

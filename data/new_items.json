@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "source_name": "Revista de educación (Mar del Plata)",
+    "source_url": "https://fh.mdp.edu.ar/revistas/index.php/r_educ/index",
+    "title": "https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/announcement",
+    "url": "https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/announcement",
+    "region": "Argentina",
+    "language": "es",
+    "tags": [
+      "educación",
+      "pedagogía"
+    ],
+    "summary": "Avisos Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica docencia educación educación superior enseñanza escuela secundaria evaluación…",
+    "score": 11.6,
+    "deadline_text": "39",
+    "deadline_iso": "2039-12-01",
+    "publication_date_text": null,
+    "publication_date_iso": null,
+    "status": "abierta",
+    "country": "Argentina",
+    "city": "Mar del Plata",
+    "latitude": -38.0055,
+    "longitude": -57.5426,
+    "call_mode": "deadline",
+    "source_kind": "revista",
+    "themes": [
+      "educación",
+      "humanidades",
+      "ciencias sociales"
+    ],
+    "strategic_score": 76,
+    "urgency": "abierta",
+    "days_left": 4732,
+    "dossier_topic": "https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/",
+    "quartile": null,
+    "quality_label": "NBRA",
+    "quality_source": "CAICYT-CONICET",
+    "sjr": null,
+    "h_index": null,
+    "open_access": false,
+    "issn": "1853-1326",
+    "latindex_catalogada": false,
+    "latindex_subtemas": [],
+    "call_type": "convocatoria",
+    "url_confidence": ""
+  }
+]
