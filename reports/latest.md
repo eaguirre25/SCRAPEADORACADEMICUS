@@ -1,35 +1,12 @@
-# Dossier diario de convocatorias | 2026-12-17
+# Dossier diario de convocatorias | 2026-12-18
 
-- Nuevas: **1** | Total relevantes: **50**
+- Nuevas: **0** | Total relevantes: **49**
 
 ## Novedades del día
 
-### https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/announcement
-
-- Fuente: **Revista de educación (Mar del Plata)**
-- País / ciudad: **Argentina / Mar del Plata**
-- Temas: **educación, humanidades, ciencias sociales**
-- Puntaje estratégico: **76**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **39 (2039-12-01)**
-- Enlace: https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/announcement
-
-Avisos Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica docencia educación educación superior enseñanza escuela secundaria evaluación…
+No aparecieron convocatorias nuevas respecto del historial guardado.
 
 ## Convocatorias de esta corrida
-
-### Announcements
-
-- Fuente: **Revista de Estudos Aplicados em Educação**
-- País / ciudad: **Brasil / São Caetano do Sul**
-- Temas: **otras**
-- Puntaje estratégico: **41**
-- Estado: **abierta**
-- Cierre: **2026-12-17 (2026-12-17)**
-- Enlace: https://seer.uscs.edu.br/index.php/revista_estudos_aplicados/pt_BR/user/setLocale/en?source=seer.uscs.edu.br%2Findex.php%2Frevista_estudos_aplicados%2Fpt_BR%2Fannouncement%2Findex
-
-Announcements | Revista de Estudos Aplicados em Educação Skip to main content Skip to main navigation menu Skip to site footer Open Menu About About the Journal Editorial Masthead Contact Submissions Privacy Statement Current Archives Announcements Indexadores Search Register Login Home / Announcements Announcements CHAMADA DE ARTIGOS Suspensão temporária das submissões 2026-12-17 A Revista de Estudos Aplicados em…
 
 ### Educação & Sociedade
 
@@ -132,7 +109,7 @@ Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos |
 - Fuente: **Políticas Educativas – PolEd**
 - País / ciudad: **Brasil / Porto Alegre**
 - Temas: **dirección escolar, educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **71**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **01/2027 (2027-01-01)**
 - Enlace: https://seer.ufrgs.br/poled
@@ -144,7 +121,7 @@ Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegac
 - Fuente: **Políticas Educativas – PolEd**
 - País / ciudad: **Brasil / Porto Alegre**
 - Temas: **dirección escolar, educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **71**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **01/2027 (2027-01-01)**
 - Enlace: https://seer.ufrgs.br/poled#homepageAnnouncements
@@ -156,7 +133,7 @@ Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegac
 - Fuente: **Revista Iberoamericana de Educación**
 - País / ciudad: **España / Madrid**
 - Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **71**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **ene (2027-01-01)**
 - Enlace: https://rieoei.org/index.php/RIE/announcement/view/45
@@ -168,7 +145,7 @@ Convocatoria para el monográfico "Salud mental y educación en la infancia y ad
 - Fuente: **Revista Iberoamericana de Educación**
 - País / ciudad: **España / Madrid**
 - Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **71**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **ene (2027-01-01)**
 - Enlace: https://rieoei.org/RIE
@@ -180,7 +157,7 @@ Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de na
 - Fuente: **Revista Iberoamericana de Educación**
 - País / ciudad: **España / Madrid**
 - Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **71**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **ene (2027-01-01)**
 - Enlace: https://rieoei.org/RIE#homepageAnnouncements
@@ -192,7 +169,7 @@ Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de na
 - Fuente: **Políticas Educativas – PolEd**
 - País / ciudad: **Brasil / Porto Alegre**
 - Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **71**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **01/2027 (2027-01-01)**
 - Enlace: https://seer.ufrgs.br/index.php/Poled/announcement
@@ -204,7 +181,7 @@ Avisos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú d
 - Fuente: **Políticas Educativas – PolEd**
 - País / ciudad: **Brasil / Porto Alegre**
 - Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **71**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **01/2027 (2027-01-01)**
 - Enlace: https://seer.ufrgs.br/index.php/Poled/announcement/view/2258
@@ -216,7 +193,7 @@ DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos
 - Fuente: **Revista Iberoamericana de Educación**
 - País / ciudad: **España / Madrid**
 - Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **71**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **a una (2027-01-01)**
 - Enlace: https://rieoei.org/index.php/RIE/about/submissions
@@ -228,7 +205,7 @@ Envíos | Revista Iberoamericana de Educación Ir al contenido principal Ir al m
 - Fuente: **Revista Iberoamericana de Educación**
 - País / ciudad: **España / Madrid**
 - Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **71**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **ene (2027-01-01)**
 - Enlace: https://rieoei.org/index.php/RIE/announcement
@@ -240,7 +217,7 @@ Avisos | Revista Iberoamericana de Educación Ir al contenido principal Ir al me
 - Fuente: **Revista Latinoamericana de Estudios Educativos**
 - País / ciudad: **Colombia / Manizales**
 - Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **71**
+- Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **a una (2027-01-01)**
 - Enlace: https://revistasojs.ucaldas.edu.co/index.php/latinoamericana/about/submissions
@@ -252,7 +229,7 @@ Envíos | Latinoamericana de Estudios Educativos toggle menu Registrarse Entrar 
 - Fuente: **Sociohistórica**
 - País / ciudad: **Argentina / La Plata**
 - Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **79**
+- Puntaje estratégico: **82**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **a una (2027-01-01)**
@@ -265,7 +242,7 @@ Envíos | Sociohistórica Navegación principal Contenido principal Barra latera
 - Fuente: **Revista SAAP**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, política**
-- Puntaje estratégico: **69**
+- Puntaje estratégico: **72**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **a una (2027-01-01)**
@@ -278,7 +255,7 @@ Envíos | REVISTA SAAP Ir al contenido principal Ir al menú de navegación prin
 - Fuente: **Archivos de Ciencias de la Educación**
 - País / ciudad: **Argentina / La Plata**
 - Temas: **educación, política, humanidades**
-- Puntaje estratégico: **68**
+- Puntaje estratégico: **71**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **a una (2027-01-01)**
@@ -291,7 +268,7 @@ Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido 
 - Fuente: **De Prácticas y Discursos**
 - País / ciudad: **Argentina / Corrientes**
 - Temas: **educación, sociología, política, ciencias sociales**
-- Puntaje estratégico: **66**
+- Puntaje estratégico: **69**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **a una (2027-01-01)**
@@ -304,7 +281,7 @@ Envíos | De Prácticas y Discursos Ir al contenido principal Ir al menú de nav
 - Fuente: **Revista Análisis de las Prácticas**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, política**
-- Puntaje estratégico: **58**
+- Puntaje estratégico: **61**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **a una (2027-01-01)**
@@ -549,7 +526,7 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-15)**
+- Cierre: **29% Días (2027-01-16)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
@@ -558,7 +535,7 @@ REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir a
 
 - Fuente: **Del prudente Saber**
 - País / ciudad: **Argentina / Paraná**
-- Temas: **dirección escolar, educación, política, humanidades, ciencias sociales**
+- Temas: **dirección escolar, educación, humanidades, ciencias sociales**
 - Puntaje estratégico: **70**
 - Estado: **permanente**
 - Cierre: **diciembre (2027-12-01)**
