@@ -1,6 +1,6 @@
-# Dossier diario de convocatorias | 2026-12-18
+# Dossier diario de convocatorias | 2026-12-19
 
-- Nuevas: **0** | Total relevantes: **49**
+- Nuevas: **0** | Total relevantes: **48**
 
 ## Novedades del día
 
@@ -526,7 +526,7 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-16)**
+- Cierre: **29% Días (2027-01-17)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
@@ -555,18 +555,6 @@ Recepción continua para la edición N° 18 de la revista "del Prudente saber...
 - Enlace: https://fh.mdp.edu.ar/revistas/index.php/r_educ/index
 
 UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica…
-
-### Envíos
-
-- Fuente: **Chuy. Revista de Estudios Literarios Latinoamericanos**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **política, humanidades, ciencias sociales**
-- Puntaje estratégico: **67**
-- Estado: **permanente**
-- Cierre: **5000 (5000-12-01)**
-- Enlace: https://revistas.untref.edu.ar/index.php/chuy/about/submissions
-
-Envíos | Chuy. Revista de Estudios Literarios Latinoamericanos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Pelcc Buscar Buscar Registrarse Entrar Inicio / Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
 
 ### Convocatorias
 
