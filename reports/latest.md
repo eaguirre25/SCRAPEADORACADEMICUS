@@ -1,24 +1,12 @@
-# Dossier diario de convocatorias | 2026-12-20
+# Dossier diario de convocatorias | 2026-12-21
 
-- Nuevas: **0** | Total relevantes: **53**
+- Nuevas: **0** | Total relevantes: **48**
 
 ## Novedades del día
 
 No aparecieron convocatorias nuevas respecto del historial guardado.
 
 ## Convocatorias de esta corrida
-
-### Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **mon (2026-12-21)**
-- Enlace: https://rieoei.org/index.php/RIE/announcement/view/11
-
-Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la…
 
 ### Educação & Sociedade
 
@@ -103,6 +91,18 @@ Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colo
 - Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#authorGuidelines
 
 Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
+### Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos
+
+- Fuente: **Revista Iberoamericana de Educación**
+- País / ciudad: **España / Madrid**
+- Temas: **educación, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **mon (2026-12-28)**
+- Enlace: https://rieoei.org/index.php/RIE/announcement/view/11
+
+Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la…
 
 ### Políticas Educativas – PolEd
 
@@ -204,7 +204,7 @@ Envíos | Revista Iberoamericana de Educación Ir al contenido principal Ir al m
 
 - Fuente: **Revista Iberoamericana de Educación**
 - País / ciudad: **España / Madrid**
-- Temas: **educación, política, ciencias sociales**
+- Temas: **educación, política, humanidades, ciencias sociales**
 - Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **ene (2027-01-01)**
@@ -265,6 +265,19 @@ Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido 
 
 ### Envíos
 
+- Fuente: **De Prácticas y Discursos**
+- País / ciudad: **Argentina / Corrientes**
+- Temas: **educación, sociología, política, ciencias sociales**
+- Puntaje estratégico: **69**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **a una (2027-01-01)**
+- Enlace: https://revistas.unne.edu.ar/index.php/dpd/about/submissions
+
+Envíos | De Prácticas y Discursos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos…
+
+### Envíos
+
 - Fuente: **Revista Análisis de las Prácticas**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, política**
@@ -275,19 +288,6 @@ Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido 
 - Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/about/submissions
 
 Envíos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los…
-
-### Envíos
-
-- Fuente: **Clío y Asociados**
-- País / ciudad: **Argentina / Santa Fe**
-- Temas: **educación, política, humanidades**
-- Puntaje estratégico: **61**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ClioyAsociados/es/about/submissions
-
-Envíos | Clío & Asociados. La historia enseñada Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Clío & Asociados. La historia enseñada Último número Números anteriores Acerca de La Revista Equipo editorial Evaluación Evaluadores Guía de buenas prácticas editoriales Bases de datos e índices Instituciones editoras Para autores Normas editoriales Envíos Llamados y…
 
 ### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
 
@@ -419,6 +419,19 @@ Propuestas de Dossier Temático | REVISTA SAAP Ir al contenido principal Ir al m
 
 Convocatoria a Dossier temático “La dimensión colectiva del trabajo docente” | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / Convocatoria a Dossier temático “La dimensión…
 
+### Convocatoria al Dossier Perspectivas y Desafíos en la Investigación Cualitativa: Método y Experiencias.
+
+- Fuente: **De Prácticas y Discursos**
+- País / ciudad: **Argentina / Corrientes**
+- Temas: **educación, sociología, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **15 de mayo del 2027 (2027-05-15)**
+- Enlace: https://revistas.unne.edu.ar/index.php/dpd/announcement/view/37
+
+Convocatoria al Dossier Perspectivas y Desafíos en la Investigación Cualitativa: Método y Experiencias. | De Prácticas y Discursos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / Convocatoria al Dossier…
+
 ### Convocatoria Dossier temático. La escuela secundaria: problemas, experiencias y perspectivas.
 
 - Fuente: **Revista Análisis de las Prácticas**
@@ -431,19 +444,6 @@ Convocatoria a Dossier temático “La dimensión colectiva del trabajo docente�
 - Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement/view/11
 
 Convocatoria Dossier temático. La escuela secundaria: problemas, experiencias y perspectivas. | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / Convocatoria Dossier temático. La…
-
-### Avisos
-
-- Fuente: **Historia de la Educación. Anuario**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **76**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **28/8 (2027-08-28)**
-- Enlace: https://www.saiehe.org.ar/anuario/revista/announcement
-
-Avisos | Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Actual Avisos Archivos Política editorial Acceso abierto, derechos de autor y gratuidad Revisión por pares…
 
 ### La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar ideas en empresas
 
@@ -526,23 +526,10 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-18)**
+- Cierre: **29% Días (2027-01-19)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
-
-### Anuario de Historia de la Educación
-
-- Fuente: **Historia de la Educación. Anuario**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades**
-- Puntaje estratégico: **78**
-- Estado: **permanente**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **5-11 (2027-05-11)**
-- Enlace: https://www.saiehe.org.ar/anuario/revista
-
-Anuario de Historia de la Educación Historia de la Educación Anuario Investigación Sociedad Argentina de Investigación y Enseñanza en Historia de la Educación Ir al contenido principal Ir al menú de navegación principal Ir al número actual Ir al pie de página del sitio Open Menu Anuario de Historia de la Educación Anuario de Historia de la Educación Actual Avisos Archivos Política editorial Acceso abierto, derechos…
 
 ### Recepción continua para la edición N° 18 de la revista “del Prudente saber…”
 
@@ -568,18 +555,6 @@ Recepción continua para la edición N° 18 de la revista "del Prudente saber...
 - Enlace: https://fh.mdp.edu.ar/revistas/index.php/r_educ/index
 
 UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica…
-
-### Envíos
-
-- Fuente: **Chuy. Revista de Estudios Literarios Latinoamericanos**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **política, humanidades, ciencias sociales**
-- Puntaje estratégico: **67**
-- Estado: **permanente**
-- Cierre: **5000 (5000-12-01)**
-- Enlace: https://revistas.untref.edu.ar/index.php/chuy/about/submissions
-
-Envíos | Chuy. Revista de Estudios Literarios Latinoamericanos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Pelcc Buscar Buscar Registrarse Entrar Inicio / Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
 
 ### Convocatorias
 
@@ -614,29 +589,6 @@ Avisos | Historia y sociedad Portal de revistas Universidad Nacional de Colombia
 
 Announcements | CONTEXTOS DE EDUCACION Skip to main content Skip to main navigation menu Skip to site footer Open Menu Current Announcements Archives Submissions Privacy Statement Política de acceso abierto Política de cargos para autores y autoras Licencia y Términos de uso Uso de herramientas de inteligencia artificial About About the Journal Editorial Team Contact Previous issues Search Register Login Home /…
 
-### Sobre la revista
-
-- Fuente: **Delito y Sociedad**
-- País / ciudad: **Argentina / Santa Fe**
-- Temas: **sociología, política, ciencias sociales**
-- Puntaje estratégico: **78**
-- Estado: **permanente**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/DelitoySociedad/about/index
-
-Sobre la revista | Delito y Sociedad Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Delito y Sociedad Último número Números anteriores Acerca de Sobre la revista Estructura editorial Contacto Indexaciones Envíos Buscar Registrarse Entrar Inicio / Sobre la revista Sobre la revista Delito y Sociedad. Revista de Ciencias Sociales es una publicación semestral,…
-
-### Para autores
-
-- Fuente: **El Taco en la Brea**
-- País / ciudad: **Argentina / Santa Fe**
-- Temas: **política, humanidades**
-- Puntaje estratégico: **64**
-- Estado: **permanente**
-- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/autores/index
-
-Para autores | El Taco en la Brea Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu El Taco en la Brea Último número Números anteriores Acerca de La Revista Buenas Prácticas Editoriales Cabecera editorial Contacto Estructura editorial Para autores Recepción de trabajos Normas de evaluación Indizaciones Buscar Registrarse Entrar Inicio / Para autores Para autores…
-
 ### Anúncios
 
 - Fuente: **Revista Exitus**
@@ -647,15 +599,3 @@ Para autores | El Taco en la Brea Ir al contenido principal Ir al menú de naveg
 - Enlace: https://portaldeperiodicos.ufopa.edu.br/index.php/revistaexitus/announcement
 
 Anúncios | Revista Exitus Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Atual Arquivos Indexadores Avaliadores ad hoc 2026 2025 2024 2023 2022 2021 2020 2019 Template Anúncios Sobre Sobre a Revista Ética e boas práticas na publicação Submissões Equipe Editorial Declaração de Privacidade Contato Buscar Cadastro Acesso Início / Anúncios Anúncios Suspensão de novas…
-
-### Sobre la revista
-
-- Fuente: **Documentos y Aportes en Administración Pública y Gestión Estatal**
-- País / ciudad: **Argentina / Santa Fe**
-- Temas: **política, humanidades, ciencias sociales**
-- Puntaje estratégico: **57**
-- Estado: **permanente**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Enlace: https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/DocumentosyAportes/about/index
-
-Sobre la revista | Documentos y Aportes en Administración Pública y Gestión Estatal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Documentos y Aportes en Administración Pública y Gestión Estatal Último número Números anteriores Acerca de Sobre la revista Estructura editorial Evaluación Contacto Envíos Avisos Buscar Registrarse Entrar Inicio / Sobre la revista…
