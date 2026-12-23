@@ -1,6 +1,6 @@
-# Dossier diario de convocatorias | 2026-12-22
+# Dossier diario de convocatorias | 2026-12-23
 
-- Nuevas: **0** | Total relevantes: **49**
+- Nuevas: **0** | Total relevantes: **37**
 
 ## Novedades del día
 
@@ -19,30 +19,6 @@ No aparecieron convocatorias nuevas respecto del historial guardado.
 - Enlace: https://www.scielo.br/j/es/
 
 Educação & Sociedade Menu Brasil Lista alfabética de periódicos Lista temática de periódicos Busca Métricas (abre em nova aba) Sobre o SciELO Brasil Contatos Reportar erro SciELO.org - Rede SciELO (abre em nova aba) Coleções nacionais e temáticas (abre em nova aba) Lista alfabética de periódicos (abre em nova aba) Lista de periódicos por assunto (abre em nova aba) Busca (abre em nova aba) Métricas (abre em nova…
-
-### Envíos
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **su (2026-12-27)**
-- Enlace: https://seer.ufrgs.br/index.php/Poled/about/submissions
-
-Envíos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes.…
-
-### Submissão
-
-- Fuente: **Educação em Revista**
-- País / ciudad: **Brasil / Belo Horizonte**
-- Temas: **educación, política**
-- Puntaje estratégico: **64**
-- Estado: **abierta**
-- Cierre: **de do (2026-12-27)**
-- Enlace: https://periodicos.ufmg.br/index.php/edrevista/about/submissions
-
-Submissão | Educação em Revista Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Sobre Histórico Comissão Editorial Política Editorial Atual Edições anteriores Submissões Templates Edições para impressão Notícias Contato Pareceristas Ad Hoc Buscar Cadastro Acesso Início / Submissão Submissão O cadastro no sistema e posterior acesso, por meio de login e senha, são…
 
 ### Historia y sociedad
 
@@ -104,30 +80,6 @@ Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colo
 
 Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la…
 
-### Políticas Educativas – PolEd
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **dirección escolar, educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **01/2027 (2027-01-01)**
-- Enlace: https://seer.ufrgs.br/poled
-
-Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Políticas Educativas – PolEd Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Avisos DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y…
-
-### Políticas Educativas – PolEd
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **dirección escolar, educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **01/2027 (2027-01-01)**
-- Enlace: https://seer.ufrgs.br/poled#homepageAnnouncements
-
-Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Políticas Educativas – PolEd Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Avisos DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y…
-
 ### Convocatoria para el monográfico "Salud mental y educación en la infancia y adolescencia iberoamericana"
 
 - Fuente: **Revista Iberoamericana de Educación**
@@ -163,30 +115,6 @@ Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de na
 - Enlace: https://rieoei.org/RIE#homepageAnnouncements
 
 Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Revista Iberoamericana de Educación Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE…
-
-### Avisos
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **01/2027 (2027-01-01)**
-- Enlace: https://seer.ufrgs.br/index.php/Poled/announcement
-
-Avisos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Avisos Avisos DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones 2026-10-29 COMITÉ ORGANIZADOR Dra.…
-
-### DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **01/2027 (2027-01-01)**
-- Enlace: https://seer.ufrgs.br/index.php/Poled/announcement/view/2258
-
-DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Avisos / DOSSIER TEMÁTICO nº 01/2027- La reforma de la…
 
 ### Envíos
 
@@ -239,19 +167,6 @@ Envíos | Sociohistórica Navegación principal Contenido principal Barra latera
 
 ### Envíos
 
-- Fuente: **Revista SAAP**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, política**
-- Puntaje estratégico: **72**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://revista.saap.org.ar/index.php/revista/about/submissions
-
-Envíos | REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de…
-
-### Envíos
-
 - Fuente: **Archivos de Ciencias de la Educación**
 - País / ciudad: **Argentina / La Plata**
 - Temas: **educación, política, humanidades**
@@ -262,19 +177,6 @@ Envíos | REVISTA SAAP Ir al contenido principal Ir al menú de navegación prin
 - Enlace: https://www.archivosdeciencias.fahce.unlp.edu.ar/about/submissions
 
 Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Archivos de Ciencias de la Educación Revistas de la FaHCE Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Historia de la revista Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
-
-### Envíos
-
-- Fuente: **De Prácticas y Discursos**
-- País / ciudad: **Argentina / Corrientes**
-- Temas: **educación, sociología, política, ciencias sociales**
-- Puntaje estratégico: **69**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://revistas.unne.edu.ar/index.php/dpd/about/submissions
-
-Envíos | De Prácticas y Discursos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos…
 
 ### Envíos
 
@@ -393,19 +295,6 @@ Announcements | Revista Análisis de las Prácticas Skip to main content Skip to
 
 Anúncios | Revista Análisis de las Prácticas Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Atual Arquivos Anúncios Sobre Sobre a Revista Submissões Equipe Editorial Declaração de Privacidade Contato Buscar Cadastro Acesso Início / Anúncios Anúncios Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
 
-### Propuestas de Dossier Temático
-
-- Fuente: **Revista SAAP**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **sociología, política**
-- Puntaje estratégico: **63**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **4 y 6 (2027-04-06)**
-- Enlace: https://revista.saap.org.ar/index.php/revista/propuestas-dossier
-
-Propuestas de Dossier Temático | REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP Buscar Registrarse Entrar Inicio / Propuestas de Dossier…
-
 ### Convocatoria a Dossier temático “La dimensión colectiva del trabajo docente”
 
 - Fuente: **Revista Análisis de las Prácticas**
@@ -418,19 +307,6 @@ Propuestas de Dossier Temático | REVISTA SAAP Ir al contenido principal Ir al m
 - Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement/view/13
 
 Convocatoria a Dossier temático “La dimensión colectiva del trabajo docente” | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / Convocatoria a Dossier temático “La dimensión…
-
-### Convocatoria al Dossier Perspectivas y Desafíos en la Investigación Cualitativa: Método y Experiencias.
-
-- Fuente: **De Prácticas y Discursos**
-- País / ciudad: **Argentina / Corrientes**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **76**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **15 de mayo del 2027 (2027-05-15)**
-- Enlace: https://revistas.unne.edu.ar/index.php/dpd/announcement/view/37
-
-Convocatoria al Dossier Perspectivas y Desafíos en la Investigación Cualitativa: Método y Experiencias. | De Prácticas y Discursos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / Convocatoria al Dossier…
 
 ### Convocatoria Dossier temático. La escuela secundaria: problemas, experiencias y perspectivas.
 
@@ -470,18 +346,6 @@ La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar id
 
 Avisos Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica docencia educación educación superior enseñanza escuela secundaria evaluación…
 
-### ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **65**
-- Estado: **abierta**
-- Cierre: **2006–2026: 20 años (2046-12-01)**
-- Enlace: https://seer.ufrgs.br/index.php/Poled/announcement/view/2254
-
-¡Feliz cumpleaños, PolEd! 2006–2026: 20 años | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Avisos / ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años ¡Feliz cumpleaños, PolEd! 2006–2026: 20 años 2026-10-01…
-
 ### Convocatorias
 
 - Fuente: **Traslaciones / convocatoria UNCuyo**
@@ -517,19 +381,6 @@ Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | E
 - Enlace: https://cuadernosdelciesal.unr.edu.ar/index.php/inicio/about
 
 Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Cabecera editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Sobre la revista Sobre la revista Enfoque y Alcance Cuadernos del CIESAL es una revista de periodicidad semestral (enero a junio y julio a…
-
-### REVISTA SAAP
-
-- Fuente: **Revista SAAP**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **78**
-- Estado: **permanente**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-20)**
-- Enlace: https://revista.saap.org.ar/
-
-REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
 
 ### Recepción continua para la edición N° 18 de la revista “del Prudente saber…”
 
