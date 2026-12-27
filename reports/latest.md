@@ -1,4 +1,4 @@
-# Dossier diario de convocatorias | 2026-12-26
+# Dossier diario de convocatorias | 2026-12-27
 
 - Nuevas: **0** | Total relevantes: **49**
 
@@ -7,90 +7,6 @@
 No aparecieron convocatorias nuevas respecto del historial guardado.
 
 ## Convocatorias de esta corrida
-
-### Educação & Sociedade
-
-- Fuente: **Educação & Sociedade**
-- País / ciudad: **Brasil / Campinas**
-- Temas: **educación, sociología, política, humanidades**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **do (2026-12-27)**
-- Enlace: https://www.scielo.br/j/es/
-
-Educação & Sociedade Menu Brasil Lista alfabética de periódicos Lista temática de periódicos Busca Métricas (abre em nova aba) Sobre o SciELO Brasil Contatos Reportar erro SciELO.org - Rede SciELO (abre em nova aba) Coleções nacionais e temáticas (abre em nova aba) Lista alfabética de periódicos (abre em nova aba) Lista de periódicos por assunto (abre em nova aba) Busca (abre em nova aba) Métricas (abre em nova…
-
-### Envíos
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **su (2026-12-27)**
-- Enlace: https://seer.ufrgs.br/index.php/Poled/about/submissions
-
-Envíos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes.…
-
-### Submissão
-
-- Fuente: **Educação em Revista**
-- País / ciudad: **Brasil / Belo Horizonte**
-- Temas: **educación, política**
-- Puntaje estratégico: **64**
-- Estado: **abierta**
-- Cierre: **de do (2026-12-27)**
-- Enlace: https://periodicos.ufmg.br/index.php/edrevista/about/submissions
-
-Submissão | Educação em Revista Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Sobre Histórico Comissão Editorial Política Editorial Atual Edições anteriores Submissões Templates Edições para impressão Notícias Contato Pareceristas Ad Hoc Buscar Cadastro Acesso Início / Submissão Submissão O cadastro no sistema e posterior acesso, por meio de login e senha, são…
-
-### Historia y sociedad
-
-- Fuente: **Historia y Sociedad**
-- País / ciudad: **Colombia / Medellín**
-- Temas: **sociología, política, humanidades**
-- Puntaje estratégico: **66**
-- Estado: **abierta**
-- Cierre: **do (2026-12-27)**
-- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions
-
-Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
-
-### Historia y sociedad
-
-- Fuente: **Historia y Sociedad**
-- País / ciudad: **Colombia / Medellín**
-- Temas: **sociología, política, humanidades**
-- Puntaje estratégico: **66**
-- Estado: **abierta**
-- Cierre: **do (2026-12-27)**
-- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#privacyStatement
-
-Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
-
-### Historia y sociedad
-
-- Fuente: **Historia y Sociedad**
-- País / ciudad: **Colombia / Medellín**
-- Temas: **sociología, política, humanidades**
-- Puntaje estratégico: **66**
-- Estado: **abierta**
-- Cierre: **do (2026-12-27)**
-- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#onlineSubmissions
-
-Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
-
-### Historia y sociedad
-
-- Fuente: **Historia y Sociedad**
-- País / ciudad: **Colombia / Medellín**
-- Temas: **sociología, política, humanidades**
-- Puntaje estratégico: **66**
-- Estado: **abierta**
-- Cierre: **do (2026-12-27)**
-- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#authorGuidelines
-
-Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
 
 ### Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos
 
@@ -289,12 +205,96 @@ Envíos | De Prácticas y Discursos Ir al contenido principal Ir al menú de nav
 
 Envíos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los…
 
+### Educação & Sociedade
+
+- Fuente: **Educação & Sociedade**
+- País / ciudad: **Brasil / Campinas**
+- Temas: **educación, sociología, política, humanidades**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **do (2027-01-03)**
+- Enlace: https://www.scielo.br/j/es/
+
+Educação & Sociedade Menu Brasil Lista alfabética de periódicos Lista temática de periódicos Busca Métricas (abre em nova aba) Sobre o SciELO Brasil Contatos Reportar erro SciELO.org - Rede SciELO (abre em nova aba) Coleções nacionais e temáticas (abre em nova aba) Lista alfabética de periódicos (abre em nova aba) Lista de periódicos por assunto (abre em nova aba) Busca (abre em nova aba) Métricas (abre em nova…
+
+### Envíos
+
+- Fuente: **Políticas Educativas – PolEd**
+- País / ciudad: **Brasil / Porto Alegre**
+- Temas: **educación, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **su (2027-01-03)**
+- Enlace: https://seer.ufrgs.br/index.php/Poled/about/submissions
+
+Envíos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes.…
+
+### Submissão
+
+- Fuente: **Educação em Revista**
+- País / ciudad: **Brasil / Belo Horizonte**
+- Temas: **educación, política**
+- Puntaje estratégico: **64**
+- Estado: **abierta**
+- Cierre: **de do (2027-01-03)**
+- Enlace: https://periodicos.ufmg.br/index.php/edrevista/about/submissions
+
+Submissão | Educação em Revista Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Sobre Histórico Comissão Editorial Política Editorial Atual Edições anteriores Submissões Templates Edições para impressão Notícias Contato Pareceristas Ad Hoc Buscar Cadastro Acesso Início / Submissão Submissão O cadastro no sistema e posterior acesso, por meio de login e senha, são…
+
+### Historia y sociedad
+
+- Fuente: **Historia y Sociedad**
+- País / ciudad: **Colombia / Medellín**
+- Temas: **sociología, política, humanidades**
+- Puntaje estratégico: **66**
+- Estado: **abierta**
+- Cierre: **do (2027-01-03)**
+- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions
+
+Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
+### Historia y sociedad
+
+- Fuente: **Historia y Sociedad**
+- País / ciudad: **Colombia / Medellín**
+- Temas: **sociología, política, humanidades**
+- Puntaje estratégico: **66**
+- Estado: **abierta**
+- Cierre: **do (2027-01-03)**
+- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#privacyStatement
+
+Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
+### Historia y sociedad
+
+- Fuente: **Historia y Sociedad**
+- País / ciudad: **Colombia / Medellín**
+- Temas: **sociología, política, humanidades**
+- Puntaje estratégico: **66**
+- Estado: **abierta**
+- Cierre: **do (2027-01-03)**
+- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#onlineSubmissions
+
+Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
+### Historia y sociedad
+
+- Fuente: **Historia y Sociedad**
+- País / ciudad: **Colombia / Medellín**
+- Temas: **sociología, política, humanidades**
+- Puntaje estratégico: **66**
+- Estado: **abierta**
+- Cierre: **do (2027-01-03)**
+- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#authorGuidelines
+
+Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
 ### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
 
 - Fuente: **Revista Análisis de las Prácticas**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, sociología, política, humanidades**
-- Puntaje estratégico: **76**
+- Puntaje estratégico: **79**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **10 de febrero de 2027 (2027-02-10)**
@@ -307,7 +307,7 @@ Convocatoria a Dossier temático “Políticas públicas y discursos sobre la es
 - Fuente: **Revista Análisis de las Prácticas**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, sociología, política**
-- Puntaje estratégico: **76**
+- Puntaje estratégico: **79**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **10 de febrero de 2027 (2027-02-10)**
@@ -320,7 +320,7 @@ Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al men
 - Fuente: **Revista Análisis de las Prácticas**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, sociología, política**
-- Puntaje estratégico: **76**
+- Puntaje estratégico: **79**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **10 de febrero de 2027 (2027-02-10)**
@@ -333,7 +333,7 @@ Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al men
 - Fuente: **Revista Análisis de las Prácticas**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, sociología, política**
-- Puntaje estratégico: **76**
+- Puntaje estratégico: **79**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **10 de febrero de 2027 (2027-02-10)**
@@ -346,7 +346,7 @@ Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al men
 - Fuente: **Revista Análisis de las Prácticas**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, sociología, política**
-- Puntaje estratégico: **76**
+- Puntaje estratégico: **79**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **10 de febrero de 2027 (2027-02-10)**
@@ -359,7 +359,7 @@ Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al men
 - Fuente: **Revista Análisis de las Prácticas**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, sociología, política**
-- Puntaje estratégico: **76**
+- Puntaje estratégico: **79**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **10 de febrero de 2027 (2027-02-10)**
@@ -372,7 +372,7 @@ Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al men
 - Fuente: **Revista Análisis de las Prácticas**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, sociología, política**
-- Puntaje estratégico: **76**
+- Puntaje estratégico: **79**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **10 de febrero de 2027 (2027-02-10)**
@@ -385,7 +385,7 @@ Announcements | Revista Análisis de las Prácticas Skip to main content Skip to
 - Fuente: **Revista Análisis de las Prácticas**
 - País / ciudad: **Argentina / Buenos Aires**
 - Temas: **educación, sociología, política**
-- Puntaje estratégico: **76**
+- Puntaje estratégico: **79**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **10 de febrero de 2027 (2027-02-10)**
@@ -526,7 +526,7 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-24)**
+- Cierre: **29% Días (2027-01-25)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
