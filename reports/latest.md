@@ -1,4 +1,4 @@
-# Dossier diario de convocatorias | 2026-12-27
+# Dossier diario de convocatorias | 2026-12-28
 
 - Nuevas: **0** | Total relevantes: **49**
 
@@ -7,18 +7,6 @@
 No aparecieron convocatorias nuevas respecto del historial guardado.
 
 ## Convocatorias de esta corrida
-
-### Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **mon (2026-12-28)**
-- Enlace: https://rieoei.org/index.php/RIE/announcement/view/11
-
-Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la…
 
 ### Políticas Educativas – PolEd
 
@@ -56,42 +44,6 @@ Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegac
 
 Convocatoria para el monográfico "Salud mental y educación en la infancia y adolescencia iberoamericana" | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada…
 
-### Revista Iberoamericana de Educación
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/RIE
-
-Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Revista Iberoamericana de Educación Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE…
-
-### Revista Iberoamericana de Educación
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/RIE#homepageAnnouncements
-
-Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Revista Iberoamericana de Educación Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE…
-
-### Avisos
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/index.php/RIE/announcement
-
-Avisos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE Entrar Inicio / Avisos Avisos Convocatoria para el monográfico…
-
 ### Avisos
 
 - Fuente: **Políticas Educativas – PolEd**
@@ -116,6 +68,30 @@ Avisos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú d
 
 DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Avisos / DOSSIER TEMÁTICO nº 01/2027- La reforma de la…
 
+### Revista Iberoamericana de Educación
+
+- Fuente: **Revista Iberoamericana de Educación**
+- País / ciudad: **España / Madrid**
+- Temas: **educación, sociología, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **ene (2027-01-01)**
+- Enlace: https://rieoei.org/RIE
+
+Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Revista Iberoamericana de Educación Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE…
+
+### Revista Iberoamericana de Educación
+
+- Fuente: **Revista Iberoamericana de Educación**
+- País / ciudad: **España / Madrid**
+- Temas: **educación, sociología, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **ene (2027-01-01)**
+- Enlace: https://rieoei.org/RIE#homepageAnnouncements
+
+Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Revista Iberoamericana de Educación Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE…
+
 ### Envíos
 
 - Fuente: **Revista Iberoamericana de Educación**
@@ -139,6 +115,18 @@ Envíos | Revista Iberoamericana de Educación Ir al contenido principal Ir al m
 - Enlace: https://revistasojs.ucaldas.edu.co/index.php/latinoamericana/about/submissions
 
 Envíos | Latinoamericana de Estudios Educativos toggle menu Registrarse Entrar Inicio Portal Inicio Revista Número actual Números anteriores Acerca de Sobre la revista Equipo editorial Orientación para los autores Políticas éticas Patrocinadores Contacto Métricas, estadísticas y analíticas Métricas locales Estadísticas de la revista Analíticas Tasa de rechazo Convocatorias Próximos números Novedades VICERRECTORÍA…
+
+### Avisos
+
+- Fuente: **Revista Iberoamericana de Educación**
+- País / ciudad: **España / Madrid**
+- Temas: **educación, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **ene (2027-01-01)**
+- Enlace: https://rieoei.org/index.php/RIE/announcement
+
+Avisos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE Entrar Inicio / Avisos Avisos Convocatoria para el monográfico…
 
 ### Envíos
 
@@ -288,6 +276,18 @@ Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colo
 - Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#authorGuidelines
 
 Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
+### Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos
+
+- Fuente: **Revista Iberoamericana de Educación**
+- País / ciudad: **España / Madrid**
+- Temas: **educación, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **mon (2027-01-04)**
+- Enlace: https://rieoei.org/index.php/RIE/announcement/view/11
+
+Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la…
 
 ### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
 
@@ -526,7 +526,7 @@ Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-25)**
+- Cierre: **29% Días (2027-01-26)**
 - Enlace: https://revista.saap.org.ar/
 
 REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
