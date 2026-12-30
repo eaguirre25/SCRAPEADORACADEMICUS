@@ -1,6 +1,6 @@
-# Dossier diario de convocatorias | 2026-12-29
+# Dossier diario de convocatorias | 2026-12-30
 
-- Nuevas: **0** | Total relevantes: **41**
+- Nuevas: **0** | Total relevantes: **45**
 
 ## Novedades del día
 
@@ -130,16 +130,29 @@ Avisos | Revista Iberoamericana de Educación Ir al contenido principal Ir al me
 
 ### Envíos
 
-- Fuente: **Revista SAAP**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, política**
-- Puntaje estratégico: **72**
+- Fuente: **Sociohistórica**
+- País / ciudad: **Argentina / La Plata**
+- Temas: **educación, sociología, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **82**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
 - Cierre: **a una (2027-01-01)**
-- Enlace: https://revista.saap.org.ar/index.php/revista/about/submissions
+- Enlace: https://www.sociohistorica.fahce.unlp.edu.ar/about/submissions
 
-Envíos | REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de…
+Envíos | Sociohistórica Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Sociohistórica Revistas de la FaHCE Actual Avisos Archivos Acerca de Sobre la revista Envíos Equipo editorial Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes. Ir a Iniciar sesión a una cuenta…
+
+### Envíos
+
+- Fuente: **Archivos de Ciencias de la Educación**
+- País / ciudad: **Argentina / La Plata**
+- Temas: **educación, política, humanidades**
+- Puntaje estratégico: **71**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **a una (2027-01-01)**
+- Enlace: https://www.archivosdeciencias.fahce.unlp.edu.ar/about/submissions
+
+Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Archivos de Ciencias de la Educación Revistas de la FaHCE Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Historia de la revista Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
 
 ### Envíos
 
@@ -202,6 +215,54 @@ Envíos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú 
 - Enlace: https://periodicos.ufmg.br/index.php/edrevista/about/submissions
 
 Submissão | Educação em Revista Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Sobre Histórico Comissão Editorial Política Editorial Atual Edições anteriores Submissões Templates Edições para impressão Notícias Contato Pareceristas Ad Hoc Buscar Cadastro Acesso Início / Submissão Submissão O cadastro no sistema e posterior acesso, por meio de login e senha, são…
+
+### Historia y sociedad
+
+- Fuente: **Historia y Sociedad**
+- País / ciudad: **Colombia / Medellín**
+- Temas: **sociología, política, humanidades**
+- Puntaje estratégico: **66**
+- Estado: **abierta**
+- Cierre: **do (2027-01-03)**
+- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions
+
+Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
+### Historia y sociedad
+
+- Fuente: **Historia y Sociedad**
+- País / ciudad: **Colombia / Medellín**
+- Temas: **sociología, política, humanidades**
+- Puntaje estratégico: **66**
+- Estado: **abierta**
+- Cierre: **do (2027-01-03)**
+- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#privacyStatement
+
+Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
+### Historia y sociedad
+
+- Fuente: **Historia y Sociedad**
+- País / ciudad: **Colombia / Medellín**
+- Temas: **sociología, política, humanidades**
+- Puntaje estratégico: **66**
+- Estado: **abierta**
+- Cierre: **do (2027-01-03)**
+- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#onlineSubmissions
+
+Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
+### Historia y sociedad
+
+- Fuente: **Historia y Sociedad**
+- País / ciudad: **Colombia / Medellín**
+- Temas: **sociología, política, humanidades**
+- Puntaje estratégico: **66**
+- Estado: **abierta**
+- Cierre: **do (2027-01-03)**
+- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#authorGuidelines
+
+Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
 
 ### Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos
 
@@ -319,19 +380,6 @@ Announcements | Revista Análisis de las Prácticas Skip to main content Skip to
 
 Anúncios | Revista Análisis de las Prácticas Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Atual Arquivos Anúncios Sobre Sobre a Revista Submissões Equipe Editorial Declaração de Privacidade Contato Buscar Cadastro Acesso Início / Anúncios Anúncios Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
 
-### Propuestas de Dossier Temático
-
-- Fuente: **Revista SAAP**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **sociología, política**
-- Puntaje estratégico: **63**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **4 y 6 (2027-04-06)**
-- Enlace: https://revista.saap.org.ar/index.php/revista/propuestas-dossier
-
-Propuestas de Dossier Temático | REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP Buscar Registrarse Entrar Inicio / Propuestas de Dossier…
-
 ### Convocatoria a Dossier temático “La dimensión colectiva del trabajo docente”
 
 - Fuente: **Revista Análisis de las Prácticas**
@@ -432,19 +480,6 @@ Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | E
 
 Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Cabecera editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Sobre la revista Sobre la revista Enfoque y Alcance Cuadernos del CIESAL es una revista de periodicidad semestral (enero a junio y julio a…
 
-### REVISTA SAAP
-
-- Fuente: **Revista SAAP**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **78**
-- Estado: **permanente**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **29% Días (2027-01-27)**
-- Enlace: https://revista.saap.org.ar/
-
-REVISTA SAAP Ir al contenido principal Ir al menú de navegación principal Ir al apartado "Acerca de la revista" Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu REVISTA SAAP Último número Todos los números Acerca de Equipo editorial Contacto Publica en Revista SAAP Guía para autoras/es Derechos de autor Ética de la revista Propuestas de Dossier Temático Política de acceso abierto SAAP…
-
 ### Recepción continua para la edición N° 18 de la revista “del Prudente saber…”
 
 - Fuente: **Del prudente Saber**
@@ -492,6 +527,17 @@ Envíos | Chuy. Revista de Estudios Literarios Latinoamericanos Ir al contenido 
 - Enlace: https://raigal.unvm.edu.ar/ojs/index.php/raigal/convocatorias
 
 Convocatorias | Raigal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Anteriores Acerca de Equipo editorial Sobre la revista Envíos Declaración de privacidad Preservación y archivo Contacto Indexada en... Convocatorias Avisos Buscar Registrarse Entrar Inicio / Convocatorias Convocatorias Llamado para el dossier temático de Raigal N°13 “Inteligencia…
+
+### Historia y sociedad
+
+- Fuente: **Historia y Sociedad**
+- País / ciudad: **Colombia / Medellín**
+- Temas: **educación, sociología, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **70**
+- Estado: **permanente**
+- Enlace: https://revistas.unal.edu.co/index.php/hisysoc/announcement
+
+Avisos | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios ES Inglés Portugués Buscar en las revistas UNAL Buscar Inicio Revistas Buscar Bibliotecas…
 
 ### Announcements
 
