@@ -1,4 +1,4 @@
-# Dossier diario de convocatorias | 2026-12-30
+# Dossier diario de convocatorias | 2026-12-31
 
 - Nuevas: **0** | Total relevantes: **45**
 
@@ -120,7 +120,7 @@ Envíos | Latinoamericana de Estudios Educativos toggle menu Registrarse Entrar 
 
 - Fuente: **Revista Iberoamericana de Educación**
 - País / ciudad: **España / Madrid**
-- Temas: **educación, política, humanidades, ciencias sociales**
+- Temas: **educación, política, ciencias sociales**
 - Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **ene (2027-01-01)**
@@ -268,7 +268,7 @@ Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colo
 
 - Fuente: **Revista Iberoamericana de Educación**
 - País / ciudad: **España / Madrid**
-- Temas: **educación, política, humanidades, ciencias sociales**
+- Temas: **educación, política, ciencias sociales**
 - Puntaje estratégico: **74**
 - Estado: **abierta**
 - Cierre: **mon (2027-01-04)**
