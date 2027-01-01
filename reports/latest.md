@@ -1,12 +1,25 @@
-# Dossier diario de convocatorias | 2026-12-31
+# Dossier diario de convocatorias | 2027-01-01
 
-- Nuevas: **0** | Total relevantes: **45**
+- Nuevas: **0** | Total relevantes: **32**
 
 ## Novedades del día
 
 No aparecieron convocatorias nuevas respecto del historial guardado.
 
 ## Convocatorias de esta corrida
+
+### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política, humanidades**
+- Puntaje estratégico: **82**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **2027 (2027-01-01)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement/view/20
+
+Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas” | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos /…
 
 ### Políticas Educativas – PolEd
 
@@ -32,18 +45,6 @@ Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegac
 
 Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Políticas Educativas – PolEd Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Avisos DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y…
 
-### Convocatoria para el monográfico "Salud mental y educación en la infancia y adolescencia iberoamericana"
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/index.php/RIE/announcement/view/45
-
-Convocatoria para el monográfico "Salud mental y educación en la infancia y adolescencia iberoamericana" | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada…
-
 ### Avisos
 
 - Fuente: **Políticas Educativas – PolEd**
@@ -67,118 +68,6 @@ Avisos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú d
 - Enlace: https://seer.ufrgs.br/index.php/Poled/announcement/view/2258
 
 DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / DOSSIER TEMÁTICO nº 01/2027- La…
-
-### Revista Iberoamericana de Educación
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/RIE
-
-Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Revista Iberoamericana de Educación Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE…
-
-### Revista Iberoamericana de Educación
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/RIE#homepageAnnouncements
-
-Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Revista Iberoamericana de Educación Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE…
-
-### Envíos
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://rieoei.org/index.php/RIE/about/submissions
-
-Envíos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE Entrar Inicio / Envíos Envíos El registro y el inicio de sesión…
-
-### Envíos | Latinoamericana de Estudios Educativos
-
-- Fuente: **Revista Latinoamericana de Estudios Educativos**
-- País / ciudad: **Colombia / Manizales**
-- Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://revistasojs.ucaldas.edu.co/index.php/latinoamericana/about/submissions
-
-Envíos | Latinoamericana de Estudios Educativos toggle menu Registrarse Entrar Inicio Portal Inicio Revista Número actual Números anteriores Acerca de Sobre la revista Equipo editorial Orientación para los autores Políticas éticas Patrocinadores Contacto Métricas, estadísticas y analíticas Métricas locales Estadísticas de la revista Analíticas Tasa de rechazo Convocatorias Próximos números Novedades VICERRECTORÍA…
-
-### Avisos
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **ene (2027-01-01)**
-- Enlace: https://rieoei.org/index.php/RIE/announcement
-
-Avisos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la RIE Entrar Inicio / Avisos Avisos Convocatoria para el monográfico…
-
-### Envíos
-
-- Fuente: **Sociohistórica**
-- País / ciudad: **Argentina / La Plata**
-- Temas: **educación, sociología, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://www.sociohistorica.fahce.unlp.edu.ar/about/submissions
-
-Envíos | Sociohistórica Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Sociohistórica Revistas de la FaHCE Actual Avisos Archivos Acerca de Sobre la revista Envíos Equipo editorial Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes. Ir a Iniciar sesión a una cuenta…
-
-### Envíos
-
-- Fuente: **Archivos de Ciencias de la Educación**
-- País / ciudad: **Argentina / La Plata**
-- Temas: **educación, política, humanidades**
-- Puntaje estratégico: **71**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://www.archivosdeciencias.fahce.unlp.edu.ar/about/submissions
-
-Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Archivos de Ciencias de la Educación Revistas de la FaHCE Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Historia de la revista Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
-
-### Envíos
-
-- Fuente: **De Prácticas y Discursos**
-- País / ciudad: **Argentina / Corrientes**
-- Temas: **educación, sociología, política, ciencias sociales**
-- Puntaje estratégico: **69**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://revistas.unne.edu.ar/index.php/dpd/about/submissions
-
-Envíos | De Prácticas y Discursos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos…
-
-### Envíos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, política**
-- Puntaje estratégico: **61**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **a una (2027-01-01)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/about/submissions
-
-Envíos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los…
 
 ### Educação & Sociedade
 
@@ -264,122 +153,6 @@ Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colo
 
 Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
 
-### Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos
-
-- Fuente: **Revista Iberoamericana de Educación**
-- País / ciudad: **España / Madrid**
-- Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **mon (2027-01-04)**
-- Enlace: https://rieoei.org/index.php/RIE/announcement/view/11
-
-Hasta nuevo aviso sólo se aceptarán trabajos para los números monográficos | Revista Iberoamericana de Educación Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Convocatorias Acerca de Sobre la revista Políticas de la editorial Código ético Equipo editorial Evaluadores 2025 Evaluadores 2026 Envíos Contacto Indexada Suscripción Buscar Boletín de la…
-
-### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades**
-- Puntaje estratégico: **79**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **10 de febrero de 2027 (2027-02-10)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement/view/20
-
-Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas” | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos /…
-
-### Avisos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **79**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **10 de febrero de 2027 (2027-02-10)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement
-
-Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Avisos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **79**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **10 de febrero de 2027 (2027-02-10)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement#pkp_content_main
-
-Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Avisos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **79**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **10 de febrero de 2027 (2027-02-10)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement#siteNav
-
-Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Avisos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **79**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **10 de febrero de 2027 (2027-02-10)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement#pkp_content_footer
-
-Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Avisos
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **79**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **10 de febrero de 2027 (2027-02-10)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/user/setLocale/es_ES?source=%2Findex.php%2Fanalisispracticas%2Fannouncement
-
-Avisos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Announcements
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **79**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **10 de febrero de 2027 (2027-02-10)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/user/setLocale/en_US?source=%2Findex.php%2Fanalisispracticas%2Fannouncement
-
-Announcements | Revista Análisis de las Prácticas Skip to main content Skip to main navigation menu Skip to site footer Open Menu Current Archives Announcements About About the Journal Submissions Editorial Team Privacy Statement Contact Search Register Login Home / Announcements Announcements Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
-### Anúncios
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política**
-- Puntaje estratégico: **79**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **10 de febrero de 2027 (2027-02-10)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/user/setLocale/pt_BR?source=%2Findex.php%2Fanalisispracticas%2Fannouncement
-
-Anúncios | Revista Análisis de las Prácticas Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Atual Arquivos Anúncios Sobre Sobre a Revista Submissões Equipe Editorial Declaração de Privacidade Contato Buscar Cadastro Acesso Início / Anúncios Anúncios Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas…
-
 ### Convocatoria a Dossier temático “La dimensión colectiva del trabajo docente”
 
 - Fuente: **Revista Análisis de las Prácticas**
@@ -431,6 +204,70 @@ Convocatoria Dossier temático. La escuela secundaria: problemas, experiencias y
 
 La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar ideas en empresas - Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | Escuelas | Institutos Secretarías Ingresantes Buscar Buscar Buscar Facultad de Educación Buscar Buscar Institucional Institucional La Facultad Organización Institucional Secretarías y Dependencias Departamento de Comunicación Consejo…
 
+### Envíos | Latinoamericana de Estudios Educativos
+
+- Fuente: **Revista Latinoamericana de Estudios Educativos**
+- País / ciudad: **Colombia / Manizales**
+- Temas: **educación, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **68**
+- Estado: **abierta**
+- Cierre: **a una (2028-01-01)**
+- Enlace: https://revistasojs.ucaldas.edu.co/index.php/latinoamericana/about/submissions
+
+Envíos | Latinoamericana de Estudios Educativos toggle menu Registrarse Entrar Inicio Portal Inicio Revista Número actual Números anteriores Acerca de Sobre la revista Equipo editorial Orientación para los autores Políticas éticas Patrocinadores Contacto Métricas, estadísticas y analíticas Métricas locales Estadísticas de la revista Analíticas Tasa de rechazo Convocatorias Próximos números Novedades VICERRECTORÍA…
+
+### Envíos
+
+- Fuente: **Sociohistórica**
+- País / ciudad: **Argentina / La Plata**
+- Temas: **educación, sociología, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **76**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **a una (2028-01-01)**
+- Enlace: https://www.sociohistorica.fahce.unlp.edu.ar/about/submissions
+
+Envíos | Sociohistórica Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Sociohistórica Revistas de la FaHCE Actual Avisos Archivos Acerca de Sobre la revista Envíos Equipo editorial Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos recientes. Ir a Iniciar sesión a una cuenta…
+
+### Envíos
+
+- Fuente: **Archivos de Ciencias de la Educación**
+- País / ciudad: **Argentina / La Plata**
+- Temas: **educación, política, humanidades**
+- Puntaje estratégico: **65**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **a una (2028-01-01)**
+- Enlace: https://www.archivosdeciencias.fahce.unlp.edu.ar/about/submissions
+
+Envíos | Archivos de Ciencias de la Educación Navegación principal Contenido principal Barra lateral Entrar Toggle navigation Archivos de Ciencias de la Educación Revistas de la FaHCE Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Historia de la revista Contacto Buscar Inicio Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
+
+### Envíos
+
+- Fuente: **De Prácticas y Discursos**
+- País / ciudad: **Argentina / Corrientes**
+- Temas: **educación, sociología, política, ciencias sociales**
+- Puntaje estratégico: **63**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **a una (2028-01-01)**
+- Enlace: https://revistas.unne.edu.ar/index.php/dpd/about/submissions
+
+Envíos | De Prácticas y Discursos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los envíos…
+
+### Envíos
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, política**
+- Puntaje estratégico: **55**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **a una (2028-01-01)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/about/submissions
+
+Envíos | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Envíos Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el estado de los…
+
 ### https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/announcement
 
 - Fuente: **Revista de educación (Mar del Plata)**
@@ -439,7 +276,7 @@ La Incubadora de Empresas UNCuyo abre una nueva convocatoria para transformar id
 - Puntaje estratégico: **76**
 - Estado: **abierta**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **39 (2039-12-01)**
+- Cierre: **39 (2039-01-01)**
 - Enlace: https://fh.mdp.edu.ar/revistas/revistasfh/index.php/r_educ/announcement
 
 Avisos Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica docencia educación educación superior enseñanza escuela secundaria evaluación…
@@ -475,7 +312,7 @@ Facultad de Educación Saltar a contenido principal UNCUYO UNCUYO Facultades | E
 - Temas: **política, humanidades, ciencias sociales**
 - Puntaje estratégico: **70**
 - Estado: **permanente**
-- Cierre: **from January (2027-01-01)**
+- Cierre: **June (2027-06-01)**
 - Enlace: https://cuadernosdelciesal.unr.edu.ar/index.php/inicio/about
 
 Sobre la revista | Cuadernos del Ciesal Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Cabecera editorial Declaración de privacidad Contacto Buscar Entrar Inicio / Sobre la revista Sobre la revista Enfoque y Alcance Cuadernos del CIESAL es una revista de periodicidad semestral (enero a junio y julio a…
@@ -500,7 +337,7 @@ Recepción continua para la edición N° 18 de la revista "del Prudente saber...
 - Puntaje estratégico: **78**
 - Estado: **permanente**
 - Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **39 (2039-12-01)**
+- Cierre: **39 (2039-01-01)**
 - Enlace: https://fh.mdp.edu.ar/revistas/index.php/r_educ/index
 
 UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación Usuario/a Nombre de usuario/a Contraseña No cerrar sesión Notificaciones Vista Suscribirse Contenido de la revista Buscar Ámbito de la búsqueda Todo Autores/as Título Resumen Términos de la indexación Texto completo Examinar Por número Por autor/a Por título Otras revistas Categorías Palabras clave Argentina aprendizaje didáctica…
@@ -512,7 +349,7 @@ UNMDP > Facultad de Humanidades > Publicaciones > Revistas Revista de Educación
 - Temas: **política, humanidades, ciencias sociales**
 - Puntaje estratégico: **67**
 - Estado: **permanente**
-- Cierre: **5000 (5000-12-01)**
+- Cierre: **5000 (5000-01-01)**
 - Enlace: https://revistas.untref.edu.ar/index.php/chuy/about/submissions
 
 Envíos | Chuy. Revista de Estudios Literarios Latinoamericanos Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Pelcc Buscar Buscar Registrarse Entrar Inicio / Envíos El registro y el inicio de sesión son necesarios para enviar elementos en línea y para comprobar el…
