@@ -1,73 +1,12 @@
-# Dossier diario de convocatorias | 2027-01-01
+# Dossier diario de convocatorias | 2027-01-02
 
-- Nuevas: **0** | Total relevantes: **32**
+- Nuevas: **0** | Total relevantes: **31**
 
 ## Novedades del día
 
 No aparecieron convocatorias nuevas respecto del historial guardado.
 
 ## Convocatorias de esta corrida
-
-### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
-
-- Fuente: **Revista Análisis de las Prácticas**
-- País / ciudad: **Argentina / Buenos Aires**
-- Temas: **educación, sociología, política, humanidades**
-- Puntaje estratégico: **82**
-- Estado: **abierta**
-- Calidad: **NBRA** · CAICYT-CONICET
-- Cierre: **2027 (2027-01-01)**
-- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement/view/20
-
-Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas” | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos /…
-
-### Políticas Educativas – PolEd
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **dirección escolar, educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **01/2027 (2027-01-01)**
-- Enlace: https://seer.ufrgs.br/poled
-
-Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Políticas Educativas – PolEd Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Avisos DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y…
-
-### Políticas Educativas – PolEd
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **dirección escolar, educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **01/2027 (2027-01-01)**
-- Enlace: https://seer.ufrgs.br/poled#homepageAnnouncements
-
-Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Políticas Educativas – PolEd Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Avisos DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y…
-
-### Avisos
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **educación, política, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **01/2027 (2027-01-01)**
-- Enlace: https://seer.ufrgs.br/index.php/Poled/announcement
-
-Avisos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones 2026-10-29 COMITÉ…
-
-### DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones
-
-- Fuente: **Políticas Educativas – PolEd**
-- País / ciudad: **Brasil / Porto Alegre**
-- Temas: **educación, política, humanidades, ciencias sociales**
-- Puntaje estratégico: **74**
-- Estado: **abierta**
-- Cierre: **01/2027 (2027-01-01)**
-- Enlace: https://seer.ufrgs.br/index.php/Poled/announcement/view/2258
-
-DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / DOSSIER TEMÁTICO nº 01/2027- La…
 
 ### Educação & Sociedade
 
@@ -152,6 +91,67 @@ Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colo
 - Enlace: https://revistas.unal.edu.co/index.php/hisysoc/about/submissions#authorGuidelines
 
 Submissão | Historia y sociedad Portal de revistas Universidad Nacional de Colombia Estamos preparando el portal para usted. Nacional / Bibliotecas Sedes UNAL Bogotá Medellín Manizales Palmira La Paz Amazonía Orinoquía Tumaco Caribe Menú Calendario académico Correo institucional Estructura UNAL ♙ Comunidad UNAL Buscar Servicios PT_BR Inglês Espanhol Buscar en las revistas UNAL Buscar Inicio Revistas Buscar…
+
+### Políticas Educativas – PolEd
+
+- Fuente: **Políticas Educativas – PolEd**
+- País / ciudad: **Brasil / Porto Alegre**
+- Temas: **dirección escolar, educación, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **01/06/2027 (2027-01-06)**
+- Enlace: https://seer.ufrgs.br/poled
+
+Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Políticas Educativas – PolEd Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Avisos DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y…
+
+### Políticas Educativas – PolEd
+
+- Fuente: **Políticas Educativas – PolEd**
+- País / ciudad: **Brasil / Porto Alegre**
+- Temas: **dirección escolar, educación, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **01/06/2027 (2027-01-06)**
+- Enlace: https://seer.ufrgs.br/poled#homepageAnnouncements
+
+Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Saltar a avisos Ir al número actual Ir al pie de página del sitio Open Menu Políticas Educativas – PolEd Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Avisos DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y…
+
+### Avisos
+
+- Fuente: **Políticas Educativas – PolEd**
+- País / ciudad: **Brasil / Porto Alegre**
+- Temas: **educación, política, ciencias sociales**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **01/06/2027 (2027-01-06)**
+- Enlace: https://seer.ufrgs.br/index.php/Poled/announcement
+
+Avisos | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos Avisos DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones 2026-10-29 COMITÉ…
+
+### DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones
+
+- Fuente: **Políticas Educativas – PolEd**
+- País / ciudad: **Brasil / Porto Alegre**
+- Temas: **educación, política, humanidades, ciencias sociales**
+- Puntaje estratégico: **74**
+- Estado: **abierta**
+- Cierre: **01/06/2027 (2027-01-06)**
+- Enlace: https://seer.ufrgs.br/index.php/Poled/announcement/view/2258
+
+DOSSIER TEMÁTICO nº 01/2027- La reforma de la educación secundaria: desafíos y contradicciones | Políticas Educativas – PolEd Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos / DOSSIER TEMÁTICO nº 01/2027- La…
+
+### Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas”
+
+- Fuente: **Revista Análisis de las Prácticas**
+- País / ciudad: **Argentina / Buenos Aires**
+- Temas: **educación, sociología, política, humanidades**
+- Puntaje estratégico: **79**
+- Estado: **abierta**
+- Calidad: **NBRA** · CAICYT-CONICET
+- Cierre: **10 de febrero de 2027 (2027-02-10)**
+- Enlace: https://portalrevistas.unipe.edu.ar/index.php/analisispracticas/announcement/view/20
+
+Convocatoria a Dossier temático “Políticas públicas y discursos sobre la escuela interpretados desde las prácticas educativas” | Revista Análisis de las Prácticas Ir al contenido principal Ir al menú de navegación principal Ir al pie de página del sitio Open Menu Actual Archivos Avisos Acerca de Sobre la revista Envíos Equipo editorial Declaración de privacidad Contacto Buscar Registrarse Entrar Inicio / Avisos /…
 
 ### Convocatoria a Dossier temático “La dimensión colectiva del trabajo docente”
 
@@ -386,14 +386,3 @@ Avisos | Historia y sociedad Portal de revistas Universidad Nacional de Colombia
 - Enlace: https://www2.hum.unrc.edu.ar/ojs/index.php/contextos/user/setLocale/en?source=%2Fojs%2Findex.php%2Fcontextos%2Fannouncement
 
 Announcements | CONTEXTOS DE EDUCACION Skip to main content Skip to main navigation menu Skip to site footer Open Menu Current Announcements Archives Submissions Privacy Statement Política de acceso abierto Política de cargos para autores y autoras Licencia y Términos de uso Uso de herramientas de inteligencia artificial About About the Journal Editorial Team Contact Previous issues Search Register Login Home /…
-
-### Anúncios
-
-- Fuente: **Revista Exitus**
-- País / ciudad: **Brasil / Santarém**
-- Temas: **educación, política**
-- Puntaje estratégico: **55**
-- Estado: **permanente**
-- Enlace: https://portaldeperiodicos.ufopa.edu.br/index.php/revistaexitus/announcement
-
-Anúncios | Revista Exitus Ir para o conteúdo principal Ir para o menu de navegação principal Ir para o rodapé Open Menu Atual Arquivos Indexadores Avaliadores ad hoc 2026 2025 2024 2023 2022 2021 2020 2019 Template Anúncios Sobre Sobre a Revista Ética e boas práticas na publicação Submissões Equipe Editorial Declaração de Privacidade Contato Buscar Cadastro Acesso Início / Anúncios Anúncios Boas festas! 2026-12-24…
